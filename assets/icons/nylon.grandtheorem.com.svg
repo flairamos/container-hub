@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <title>Nylon</title>
+  <!-- The hexagon is unchanged: pointy-top, brand blue, no outline. -->
+  <polygon points="32,1 58.85,16.5 58.85,47.5 32,63 5.15,47.5 5.15,16.5" fill="#378ADD"/>
+  <!-- The N is one closed outline with mitred corners and square ends. Its left foot is
+       sheared to a point at 30 degrees - the slope the hexagon's own edges run at, so the
+       cut is parallel to the edge below it rather than merely near it. The diagonal's
+       lower edge lands exactly on the right stem's, so the two close into one flat base.
+       Near-black rather than white: against this blue it carries 5.0:1 where white
+       carries 3.6:1. -->
+  <path d="M 20 18 L 27 18 L 37 34.47 L 37 18 L 44 18 L 44 46 L 37 46 L 27 29.53
+           L 27 41.96 L 20 46 Z" fill="#15181C"/>
+</svg>

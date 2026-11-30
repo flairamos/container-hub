@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background circle with black border -->
+  <circle cx="256" cy="256" r="236" fill="#FFFFFF" stroke="#000000" stroke-width="32" />
+  
+  <!-- Red 'A' Path -->
+  <path fill="#E50914" fill-rule="evenodd" d="M 203.5,156 L 233.5,156 L 293.5,356 L 251.5,356 L 240.5,315 L 196.5,315 L 185.5,356 L 143.5,356 Z M 218.5,200 L 231.5,278 L 205.5,278 Z" />
+  
+  <!-- Blue 'I' Rect -->
+  <rect x="313.5" y="156" width="45" height="200" rx="6" fill="#0066FF" />
+</svg>
