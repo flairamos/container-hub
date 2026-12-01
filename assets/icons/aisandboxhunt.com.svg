@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26">
+  <style>.a{stroke:#077a55}.f{fill:#0d1218;stroke:#0d1218}@media (prefers-color-scheme:dark){.a{stroke:#3ef0a8}.f{fill:#e8eef5;stroke:#e8eef5}}</style>
+  <circle class="a" cx="13" cy="13" r="9.5" fill="none" stroke-width="3"/>
+  <circle class="f" cx="13" cy="13" r="3" stroke-width="0"/>
+  <path class="f" d="M13 1v5M13 20v5M1 13h5M20 13h5" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

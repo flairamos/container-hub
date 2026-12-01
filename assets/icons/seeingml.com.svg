@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Background -->
+  <rect width="32" height="32" rx="5" fill="#1a1614"/>
+
+  <!-- Sine curve: one full period across the canvas -->
+  <path
+    d="M2 16 C6 9, 10 9, 14 16 S22 23, 26 16"
+    stroke="#c4b8aa"
+    stroke-width="1.5"
+    fill="none"
+    opacity="0.55"
+    stroke-linecap="round"
+  />
+
+  <!-- Vector arrow shaft: bottom-left → upper-right -->
+  <line
+    x1="7" y1="25"
+    x2="21" y2="11"
+    stroke="#7c6fcd"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Arrowhead: ↗ L-shape at tip (24, 8) -->
+  <polyline
+    points="17,8 24,8 24,15"
+    stroke="#7c6fcd"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+</svg>
