@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <style>
+    .fg { color: #09090b; }
+    @media (prefers-color-scheme: dark) { .fg { color: #fafafa; } }
+  </style>
+  <g class="fg">
+    <path d="M3 10V3H10M22 3H29V10M3 22V29H10M22 29H29V22" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/>
+    <rect x="8.5" y="8.5" width="6.5" height="15" rx="0.75" fill="currentColor"/>
+    <rect x="17" y="8.5" width="6.5" height="6.5" rx="0.75" fill="currentColor" opacity="0.38"/>
+    <rect x="17" y="17" width="6.5" height="6.5" rx="0.75" fill="currentColor"/>
+  </g>
+</svg>
