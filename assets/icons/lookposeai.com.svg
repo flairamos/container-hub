@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lp-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="lp-spark" x1="42" y1="10" x2="56" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#lp-bg)"/>
+  <!-- Editorial viewfinder corner brackets -->
+  <path d="M12 20V13.5C12 12.67 12.67 12 13.5 12H20" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M52 44V50.5C52 51.33 51.33 52 50.5 52H44" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Architectural interlocking LP monogram -->
+  <path d="M20 20V44H31" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 44V21.5H39.5C43.64 21.5 46.5 24.1 46.5 28C46.5 31.9 43.64 34.5 39.5 34.5H31" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Luminous AI 4-point star accent -->
+  <path d="M49 9L50.5 13.5L55 15L50.5 16.5L49 21L47.5 16.5L43 15L47.5 13.5L49 9Z" fill="url(#lp-spark)"/>
+</svg>
