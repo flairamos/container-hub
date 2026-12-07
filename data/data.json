@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T12:11:53.196Z",
-  "updatedAt": "2026-12-06T12:11:53.196Z",
+  "generatedAt": "2026-12-07T13:49:08.895Z",
+  "updatedAt": "2026-12-07T13:49:08.895Z",
   "site": {
     "name": "Container Hub",
     "title": "AI 工具导航",
@@ -14,14 +14,14 @@
       "name": "AI 编码智能体",
       "emoji": "⌨️",
       "description": "终端 / IDE 里的 AI 程序员",
-      "count": 34
+      "count": 33
     },
     {
       "id": "llm-provider",
       "name": "大模型供应商",
       "emoji": "🧠",
       "description": "模型官方与 API 入口",
-      "count": 119
+      "count": 114
     },
     {
       "id": "token-gateway",
@@ -35,7 +35,7 @@
       "name": "Agent / MCP 框架",
       "emoji": "🧩",
       "description": "构建智能体与工具生态",
-      "count": 78
+      "count": 84
     },
     {
       "id": "ai-media",
@@ -49,7 +49,7 @@
       "name": "写作 / PPT / 文档",
       "emoji": "✍️",
       "description": "文案、演示与文档处理",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai-productivity",
@@ -84,27 +84,27 @@
       "name": "综合 AI 工具",
       "emoji": "✨",
       "description": "通用对话与多场景助手",
-      "count": 88
+      "count": 87
     }
   ],
   "stats": {
     "total": 400,
     "online": 400,
-    "newThisWeek": 24,
+    "newThisWeek": 26,
     "categories": {
-      "coding-agent": 34,
-      "llm-provider": 119,
+      "coding-agent": 33,
+      "llm-provider": 114,
       "token-gateway": 14,
-      "agent-framework": 78,
+      "agent-framework": 84,
       "ai-media": 23,
-      "ai-writing": 11,
+      "ai-writing": 12,
       "ai-productivity": 13,
       "ai-directory": 8,
       "free-api": 4,
       "learning": 8,
-      "ai-tool": 88
+      "ai-tool": 87
     },
-    "checkedAt": "2026-12-06T12:11:53.196Z"
+    "checkedAt": "2026-12-07T13:49:08.895Z"
   },
   "popular": [
     "host:opencode.ai",
@@ -143,7 +143,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.060Z",
+      "lastSeenAt": "2026-12-07T13:49:22.540Z",
       "status": "online",
       "failures": 0
     },
@@ -168,7 +168,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.303Z",
+      "lastSeenAt": "2026-12-07T13:49:22.707Z",
       "status": "online",
       "failures": 0
     },
@@ -194,7 +194,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.236Z",
+      "lastSeenAt": "2026-12-07T13:49:22.649Z",
       "status": "online",
       "failures": 0
     },
@@ -218,10 +218,10 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
-      "failures": 4,
-      "lastCheckedAt": "2026-12-06T12:12:09.640Z"
+      "failures": 5,
+      "lastCheckedAt": "2026-12-07T13:49:23.241Z"
     },
     {
       "id": "host:claude.com",
@@ -245,7 +245,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.026Z",
+      "lastSeenAt": "2026-12-07T13:49:22.767Z",
       "status": "online",
       "failures": 0
     },
@@ -271,7 +271,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.126Z",
+      "lastSeenAt": "2026-12-07T13:49:22.630Z",
       "status": "online",
       "failures": 0
     },
@@ -295,7 +295,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.234Z",
+      "lastSeenAt": "2026-12-07T13:49:22.717Z",
       "status": "online",
       "failures": 0
     },
@@ -320,7 +320,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.314Z",
+      "lastSeenAt": "2026-12-07T13:49:22.803Z",
       "status": "online",
       "failures": 0
     },
@@ -346,7 +346,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.103Z",
+      "lastSeenAt": "2026-12-07T13:49:22.624Z",
       "status": "online",
       "failures": 0
     },
@@ -371,7 +371,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.163Z",
+      "lastSeenAt": "2026-12-07T13:49:23.183Z",
       "status": "online",
       "failures": 0
     },
@@ -399,7 +399,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T07:34:10Z",
-      "lastSeenAt": "2026-12-06T12:12:09.168Z",
+      "lastSeenAt": "2026-12-07T13:49:22.648Z",
       "status": "online",
       "failures": 0
     },
@@ -424,7 +424,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:10.915Z",
+      "lastSeenAt": "2026-12-07T13:49:24.166Z",
       "status": "online",
       "failures": 0
     },
@@ -448,7 +448,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:10.386Z",
+      "lastSeenAt": "2026-12-07T13:49:23.988Z",
       "status": "online",
       "failures": 0
     },
@@ -473,7 +473,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.644Z",
+      "lastSeenAt": "2026-12-07T13:49:22.726Z",
       "status": "online",
       "failures": 0
     },
@@ -497,7 +497,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.837Z",
+      "lastSeenAt": "2026-12-07T13:49:23.383Z",
       "status": "online",
       "failures": 0
     },
@@ -521,7 +521,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.438Z",
+      "lastSeenAt": "2026-12-07T13:49:23.022Z",
       "status": "online",
       "failures": 0
     },
@@ -546,7 +546,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.542Z",
+      "lastSeenAt": "2026-12-07T13:49:23.259Z",
       "status": "online",
       "failures": 0
     },
@@ -570,10 +570,10 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
-      "failures": 4,
-      "lastCheckedAt": "2026-12-06T12:12:11.211Z"
+      "failures": 5,
+      "lastCheckedAt": "2026-12-07T13:49:24.422Z"
     },
     {
       "id": "host:siliconflow.cn",
@@ -595,7 +595,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:11.938Z",
+      "lastSeenAt": "2026-12-07T13:49:25.423Z",
       "status": "online",
       "failures": 0
     },
@@ -619,7 +619,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:09.959Z",
+      "lastSeenAt": "2026-12-07T13:49:23.400Z",
       "status": "online",
       "failures": 0
     },
@@ -644,7 +644,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:11.382Z",
+      "lastSeenAt": "2026-12-07T13:49:24.151Z",
       "status": "online",
       "failures": 0
     },
@@ -669,7 +669,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:11.006Z",
+      "lastSeenAt": "2026-12-07T13:49:24.080Z",
       "status": "online",
       "failures": 0
     },
@@ -693,7 +693,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:10.809Z",
+      "lastSeenAt": "2026-12-07T13:49:23.801Z",
       "status": "online",
       "failures": 0
     },
@@ -717,7 +717,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:13.018Z",
+      "lastSeenAt": "2026-12-07T13:49:25.843Z",
       "status": "online",
       "failures": 0
     },
@@ -741,7 +741,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:12.620Z",
+      "lastSeenAt": "2026-12-07T13:49:25.793Z",
       "status": "online",
       "failures": 0
     },
@@ -766,7 +766,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:11.008Z",
+      "lastSeenAt": "2026-12-07T13:49:24.135Z",
       "status": "online",
       "failures": 0
     },
@@ -790,7 +790,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.195Z",
+      "lastSeenAt": "2026-12-07T13:49:24.494Z",
       "status": "online",
       "failures": 0
     },
@@ -814,7 +814,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.440Z",
+      "lastSeenAt": "2026-12-07T13:49:24.330Z",
       "status": "online",
       "failures": 0
     },
@@ -838,7 +838,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.157Z",
+      "lastSeenAt": "2026-12-07T13:49:24.277Z",
       "status": "online",
       "failures": 0
     },
@@ -863,7 +863,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:11.858Z",
+      "lastSeenAt": "2026-12-07T13:49:24.337Z",
       "status": "online",
       "failures": 0
     },
@@ -888,7 +888,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.450Z",
+      "lastSeenAt": "2026-12-07T13:49:24.806Z",
       "status": "online",
       "failures": 0
     },
@@ -912,7 +912,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.475Z",
+      "lastSeenAt": "2026-12-07T13:49:24.574Z",
       "status": "online",
       "failures": 0
     },
@@ -936,7 +936,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.853Z",
+      "lastSeenAt": "2026-12-07T13:49:24.685Z",
       "status": "online",
       "failures": 0
     },
@@ -960,7 +960,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:11.949Z",
+      "lastSeenAt": "2026-12-07T13:49:24.646Z",
       "status": "online",
       "failures": 0
     },
@@ -985,7 +985,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:11.954Z",
+      "lastSeenAt": "2026-12-07T13:49:25.039Z",
       "status": "online",
       "failures": 0
     },
@@ -1009,7 +1009,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:12.255Z",
+      "lastSeenAt": "2026-12-07T13:49:25.437Z",
       "status": "online",
       "failures": 0
     },
@@ -1034,7 +1034,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:31:35.469Z",
-      "lastSeenAt": "2026-12-06T12:12:12.352Z",
+      "lastSeenAt": "2026-12-07T13:49:25.363Z",
       "status": "online",
       "failures": 0
     },
@@ -1058,7 +1058,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:12.197Z",
+      "lastSeenAt": "2026-12-07T13:49:24.911Z",
       "status": "online",
       "failures": 0
     },
@@ -1082,7 +1082,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:12.179Z",
+      "lastSeenAt": "2026-12-07T13:49:25.100Z",
       "status": "online",
       "failures": 0
     },
@@ -1106,7 +1106,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:12.311Z",
+      "lastSeenAt": "2026-12-07T13:49:25.139Z",
       "status": "online",
       "failures": 0
     },
@@ -1131,7 +1131,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:12.173Z",
+      "lastSeenAt": "2026-12-07T13:49:25.141Z",
       "status": "online",
       "failures": 0
     },
@@ -1156,7 +1156,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:12.279Z",
+      "lastSeenAt": "2026-12-07T13:49:25.204Z",
       "status": "online",
       "failures": 0
     },
@@ -1180,7 +1180,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:12.396Z",
+      "lastSeenAt": "2026-12-07T13:49:25.347Z",
       "status": "online",
       "failures": 0
     },
@@ -1204,7 +1204,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:13.111Z",
+      "lastSeenAt": "2026-12-07T13:49:25.327Z",
       "status": "online",
       "failures": 0
     },
@@ -1228,7 +1228,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:18.000Z",
+      "lastSeenAt": "2026-12-07T13:49:30.691Z",
       "status": "online",
       "failures": 0
     },
@@ -1252,7 +1252,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:14.309Z",
+      "lastSeenAt": "2026-12-07T13:49:26.445Z",
       "status": "online",
       "failures": 0
     },
@@ -1276,7 +1276,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:14.872Z",
+      "lastSeenAt": "2026-12-07T13:49:35.247Z",
       "status": "online",
       "failures": 0
     },
@@ -1301,7 +1301,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.152Z",
+      "lastSeenAt": "2026-12-07T13:49:28.893Z",
       "status": "online",
       "failures": 0
     },
@@ -1325,10 +1325,10 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
-      "failures": 4,
-      "lastCheckedAt": "2026-12-06T12:12:14.652Z"
+      "failures": 5,
+      "lastCheckedAt": "2026-12-07T13:49:27.833Z"
     },
     {
       "id": "host:aihubmix.com",
@@ -1350,7 +1350,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:13.913Z",
+      "lastSeenAt": "2026-12-07T13:49:26.297Z",
       "status": "online",
       "failures": 0
     },
@@ -1375,7 +1375,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:13.939Z",
+      "lastSeenAt": "2026-12-07T13:49:26.285Z",
       "status": "online",
       "failures": 0
     },
@@ -1399,7 +1399,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:13.781Z",
+      "lastSeenAt": "2026-12-07T13:49:26.177Z",
       "status": "online",
       "failures": 0
     },
@@ -1423,7 +1423,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:13.901Z",
+      "lastSeenAt": "2026-12-07T13:49:26.310Z",
       "status": "online",
       "failures": 0
     },
@@ -1447,10 +1447,10 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
-      "failures": 4,
-      "lastCheckedAt": "2026-12-06T12:12:14.290Z"
+      "failures": 5,
+      "lastCheckedAt": "2026-12-07T13:49:26.873Z"
     },
     {
       "id": "host:groq.com",
@@ -1473,7 +1473,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:14.106Z",
+      "lastSeenAt": "2026-12-07T13:49:26.456Z",
       "status": "online",
       "failures": 0
     },
@@ -1497,7 +1497,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:14.082Z",
+      "lastSeenAt": "2026-12-07T13:49:26.454Z",
       "status": "online",
       "failures": 0
     },
@@ -1521,7 +1521,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:14.499Z",
+      "lastSeenAt": "2026-12-07T13:49:26.664Z",
       "status": "online",
       "failures": 0
     },
@@ -1546,7 +1546,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:17.707Z",
+      "lastSeenAt": "2026-12-07T13:49:30.260Z",
       "status": "online",
       "failures": 0
     },
@@ -1571,7 +1571,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:14.588Z",
+      "lastSeenAt": "2026-12-07T13:49:26.639Z",
       "status": "online",
       "failures": 0
     },
@@ -1595,7 +1595,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:14.751Z",
+      "lastSeenAt": "2026-12-07T13:49:26.867Z",
       "status": "online",
       "failures": 0
     },
@@ -1619,7 +1619,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:14.898Z",
+      "lastSeenAt": "2026-12-07T13:49:26.870Z",
       "status": "online",
       "failures": 0
     },
@@ -1643,7 +1643,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:14.856Z",
+      "lastSeenAt": "2026-12-07T13:49:27.102Z",
       "status": "online",
       "failures": 0
     },
@@ -1667,7 +1667,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:14.942Z",
+      "lastSeenAt": "2026-12-07T13:49:27.045Z",
       "status": "online",
       "failures": 0
     },
@@ -1691,7 +1691,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:16.313Z",
+      "lastSeenAt": "2026-12-07T13:49:27.535Z",
       "status": "online",
       "failures": 0
     },
@@ -1715,7 +1715,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:15.283Z",
+      "lastSeenAt": "2026-12-07T13:49:27.307Z",
       "status": "online",
       "failures": 0
     },
@@ -1739,7 +1739,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:15.253Z",
+      "lastSeenAt": "2026-12-07T13:49:27.274Z",
       "status": "online",
       "failures": 0
     },
@@ -1760,28 +1760,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T15:01:50Z",
-      "lastSeenAt": "2026-12-06T12:12:15.223Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:gulivan/worker755",
-      "url": "https://github.com/gulivan/worker755",
-      "domain": "github.com",
-      "title": "I built a game where you are an LLM's subagent",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/github-gulivan-worker755.jpg",
-      "score": 60,
-      "weight": 8,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-22T13:56:58Z",
-      "lastSeenAt": "2026-12-06T12:12:15.508Z",
+      "lastSeenAt": "2026-12-07T13:49:27.528Z",
       "status": "online",
       "failures": 0
     },
@@ -1802,7 +1781,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T14:44:22Z",
-      "lastSeenAt": "2026-12-06T12:12:17.173Z",
+      "lastSeenAt": "2026-12-07T13:49:28.771Z",
       "status": "online",
       "failures": 0
     },
@@ -1827,7 +1806,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.583Z",
+      "lastSeenAt": "2026-12-07T13:49:28.400Z",
       "status": "online",
       "failures": 0
     },
@@ -1851,7 +1830,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:21.907Z",
+      "lastSeenAt": "2026-12-07T13:49:30.338Z",
       "status": "online",
       "failures": 0
     },
@@ -1872,7 +1851,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T12:50:44.271Z",
-      "lastSeenAt": "2026-12-06T12:12:16.299Z",
+      "lastSeenAt": "2026-12-07T13:49:27.969Z",
       "status": "online",
       "failures": 0
     },
@@ -1897,7 +1876,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.364Z",
+      "lastSeenAt": "2026-12-07T13:49:28.175Z",
       "status": "online",
       "failures": 0
     },
@@ -1921,7 +1900,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.681Z",
+      "lastSeenAt": "2026-12-07T13:49:28.442Z",
       "status": "online",
       "failures": 0
     },
@@ -1945,7 +1924,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.476Z",
+      "lastSeenAt": "2026-12-07T13:49:28.513Z",
       "status": "online",
       "failures": 0
     },
@@ -1969,7 +1948,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.494Z",
+      "lastSeenAt": "2026-12-07T13:49:28.566Z",
       "status": "online",
       "failures": 0
     },
@@ -1990,7 +1969,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T14:24:52Z",
-      "lastSeenAt": "2026-12-06T12:12:17.091Z",
+      "lastSeenAt": "2026-12-07T13:49:29.237Z",
       "status": "online",
       "failures": 0
     },
@@ -2015,7 +1994,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:31:35.469Z",
-      "lastSeenAt": "2026-12-06T12:12:16.782Z",
+      "lastSeenAt": "2026-12-07T13:49:29.102Z",
       "status": "online",
       "failures": 0
     },
@@ -2039,7 +2018,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:17.460Z",
+      "lastSeenAt": "2026-12-07T13:49:29.518Z",
       "status": "online",
       "failures": 0
     },
@@ -2063,7 +2042,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:17.514Z",
+      "lastSeenAt": "2026-12-07T13:49:29.845Z",
       "status": "online",
       "failures": 0
     },
@@ -2087,7 +2066,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:16.935Z",
+      "lastSeenAt": "2026-12-07T13:49:29.220Z",
       "status": "online",
       "failures": 0
     },
@@ -2108,7 +2087,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T04:32:06.899Z",
-      "lastSeenAt": "2026-12-06T12:12:17.304Z",
+      "lastSeenAt": "2026-12-07T13:49:29.599Z",
       "status": "online",
       "failures": 0
     },
@@ -2127,9 +2106,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:17.393Z",
+      "lastSeenAt": "2026-12-07T13:49:29.738Z",
       "status": "online",
       "failures": 0
     },
@@ -2150,7 +2129,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:17.589Z",
+      "lastSeenAt": "2026-12-07T13:49:30.043Z",
       "status": "online",
       "failures": 0
     },
@@ -2174,7 +2153,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:17.362Z",
+      "lastSeenAt": "2026-12-07T13:49:29.676Z",
       "status": "online",
       "failures": 0
     },
@@ -2198,7 +2177,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:17.735Z",
+      "lastSeenAt": "2026-12-07T13:49:30.061Z",
       "status": "online",
       "failures": 0
     },
@@ -2219,7 +2198,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:18.279Z",
+      "lastSeenAt": "2026-12-07T13:49:30.421Z",
       "status": "online",
       "failures": 0
     },
@@ -2243,7 +2222,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:17.557Z",
+      "lastSeenAt": "2026-12-07T13:49:29.966Z",
       "status": "online",
       "failures": 0
     },
@@ -2264,7 +2243,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T21:47:13Z",
-      "lastSeenAt": "2026-12-06T12:12:17.702Z",
+      "lastSeenAt": "2026-12-07T13:49:30.271Z",
       "status": "online",
       "failures": 0
     },
@@ -2285,7 +2264,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:17.713Z",
+      "lastSeenAt": "2026-12-07T13:49:30.189Z",
       "status": "online",
       "failures": 0
     },
@@ -2309,7 +2288,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:19.895Z",
+      "lastSeenAt": "2026-12-07T13:49:31.685Z",
       "status": "online",
       "failures": 0
     },
@@ -2333,7 +2312,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:18.390Z",
+      "lastSeenAt": "2026-12-07T13:49:31.424Z",
       "status": "online",
       "failures": 0
     },
@@ -2357,7 +2336,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:20.172Z",
+      "lastSeenAt": "2026-12-07T13:49:32.237Z",
       "status": "online",
       "failures": 0
     },
@@ -2381,7 +2360,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:22.296Z",
+      "lastSeenAt": "2026-12-07T13:49:33.857Z",
       "status": "online",
       "failures": 0
     },
@@ -2402,7 +2381,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T20:58:12Z",
-      "lastSeenAt": "2026-12-06T12:12:18.200Z",
+      "lastSeenAt": "2026-12-07T13:49:30.751Z",
       "status": "online",
       "failures": 0
     },
@@ -2411,7 +2390,7 @@
       "url": "https://docs.aimlapi.com/",
       "domain": "docs.aimlapi.com",
       "title": "AI/ML API",
-      "description": "AI/ML API 在 models.dev 收录 156 个模型，可通过 API 接入。",
+      "description": "AI/ML API 在 models.dev 收录 154 个模型，可通过 API 接入。",
       "category": "llm-provider",
       "tags": [],
       "icon": "assets/icons/docs.aimlapi.com.avif",
@@ -2423,7 +2402,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:18.359Z",
+      "lastSeenAt": "2026-12-07T13:49:30.824Z",
       "status": "online",
       "failures": 0
     },
@@ -2444,7 +2423,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
-      "lastSeenAt": "2026-12-06T12:12:19.042Z",
+      "lastSeenAt": "2026-12-07T13:49:31.348Z",
       "status": "online",
       "failures": 0
     },
@@ -2465,7 +2444,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T17:15:40Z",
-      "lastSeenAt": "2026-12-06T12:12:18.881Z",
+      "lastSeenAt": "2026-12-07T13:49:31.189Z",
       "status": "online",
       "failures": 0
     },
@@ -2489,7 +2468,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:19.448Z",
+      "lastSeenAt": "2026-12-07T13:49:31.705Z",
       "status": "online",
       "failures": 0
     },
@@ -2513,7 +2492,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:18.774Z",
+      "lastSeenAt": "2026-12-07T13:49:31.802Z",
       "status": "online",
       "failures": 0
     },
@@ -2534,7 +2513,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:19.648Z",
+      "lastSeenAt": "2026-12-07T13:49:31.603Z",
       "status": "online",
       "failures": 0
     },
@@ -2558,7 +2537,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:19.204Z",
+      "lastSeenAt": "2026-12-07T13:49:31.513Z",
       "status": "online",
       "failures": 0
     },
@@ -2579,7 +2558,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T03:19:02Z",
-      "lastSeenAt": "2026-12-06T12:12:19.548Z",
+      "lastSeenAt": "2026-12-07T13:49:31.760Z",
       "status": "online",
       "failures": 0
     },
@@ -2604,7 +2583,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:19.568Z",
+      "lastSeenAt": "2026-12-07T13:49:32.001Z",
       "status": "online",
       "failures": 0
     },
@@ -2625,7 +2604,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:19.929Z",
+      "lastSeenAt": "2026-12-07T13:49:31.892Z",
       "status": "online",
       "failures": 0
     },
@@ -2646,7 +2625,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:20.472Z",
+      "lastSeenAt": "2026-12-07T13:49:32.645Z",
       "status": "online",
       "failures": 0
     },
@@ -2670,7 +2649,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:20.210Z",
+      "lastSeenAt": "2026-12-07T13:49:32.257Z",
       "status": "online",
       "failures": 0
     },
@@ -2691,7 +2670,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:20.180Z",
+      "lastSeenAt": "2026-12-07T13:49:31.981Z",
       "status": "online",
       "failures": 0
     },
@@ -2705,14 +2684,14 @@
       "tags": [],
       "icon": "assets/icons/d20bench.com.png",
       "score": 58,
-      "weight": 5.894316062684439,
+      "weight": 6.062957834084511,
       "source": [
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T21:38:56Z",
-      "lastSeenAt": "2026-12-06T12:12:20.013Z",
+      "lastSeenAt": "2026-12-07T13:49:32.033Z",
       "status": "online",
       "failures": 0
     },
@@ -2733,7 +2712,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:20.155Z",
+      "lastSeenAt": "2026-12-07T13:49:32.137Z",
       "status": "online",
       "failures": 0
     },
@@ -2754,7 +2733,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T04:32:06.899Z",
-      "lastSeenAt": "2026-12-06T12:12:20.194Z",
+      "lastSeenAt": "2026-12-07T13:49:32.182Z",
       "status": "online",
       "failures": 0
     },
@@ -2768,14 +2747,14 @@
       "tags": [],
       "icon": "assets/icons/superdurable.io.png",
       "score": 58,
-      "weight": 5.352182518111363,
+      "weight": 5.40823996531185,
       "source": [
         "hn"
       ],
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T21:39:40Z",
-      "lastSeenAt": "2026-12-06T12:12:20.439Z",
+      "lastSeenAt": "2026-12-07T13:49:32.790Z",
       "status": "online",
       "failures": 0
     },
@@ -2796,7 +2775,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:20.475Z",
+      "lastSeenAt": "2026-12-07T13:49:32.662Z",
       "status": "online",
       "failures": 0
     },
@@ -2817,7 +2796,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:20.873Z",
+      "lastSeenAt": "2026-12-07T13:49:32.850Z",
       "status": "online",
       "failures": 0
     },
@@ -2838,7 +2817,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T16:07:38Z",
-      "lastSeenAt": "2026-12-06T12:12:20.626Z",
+      "lastSeenAt": "2026-12-07T13:49:32.773Z",
       "status": "online",
       "failures": 0
     },
@@ -2857,9 +2836,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:20.453Z",
+      "lastSeenAt": "2026-12-07T13:49:32.483Z",
       "status": "online",
       "failures": 0
     },
@@ -2884,7 +2863,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:20.748Z",
+      "lastSeenAt": "2026-12-07T13:49:32.970Z",
       "status": "online",
       "failures": 0
     },
@@ -2905,7 +2884,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T18:35:17Z",
-      "lastSeenAt": "2026-12-06T12:12:21.014Z",
+      "lastSeenAt": "2026-12-07T13:49:33.452Z",
       "status": "online",
       "failures": 0
     },
@@ -2926,7 +2905,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T08:37:09Z",
-      "lastSeenAt": "2026-12-06T12:12:20.670Z",
+      "lastSeenAt": "2026-12-07T13:49:32.767Z",
       "status": "online",
       "failures": 0
     },
@@ -2947,7 +2926,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:20.815Z",
+      "lastSeenAt": "2026-12-07T13:49:33.004Z",
       "status": "online",
       "failures": 0
     },
@@ -2968,7 +2947,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T05:04:41Z",
-      "lastSeenAt": "2026-12-06T12:12:21.118Z",
+      "lastSeenAt": "2026-12-07T13:49:33.400Z",
       "status": "online",
       "failures": 0
     },
@@ -2989,7 +2968,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:24.157Z",
+      "lastSeenAt": "2026-12-07T13:49:35.999Z",
       "status": "online",
       "failures": 0
     },
@@ -3003,14 +2982,14 @@
       "tags": [],
       "icon": "assets/icons/gitvolt.com.svg",
       "score": 58,
-      "weight": 5.510545010206612,
+      "weight": 5.684845361644412,
       "source": [
         "hn"
       ],
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T08:17:20Z",
-      "lastSeenAt": "2026-12-06T12:12:20.858Z",
+      "lastSeenAt": "2026-12-07T13:49:33.335Z",
       "status": "online",
       "failures": 0
     },
@@ -3034,7 +3013,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:21.199Z",
+      "lastSeenAt": "2026-12-07T13:49:33.299Z",
       "status": "online",
       "failures": 0
     },
@@ -3055,7 +3034,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:21.383Z",
+      "lastSeenAt": "2026-12-07T13:49:33.834Z",
       "status": "online",
       "failures": 0
     },
@@ -3076,7 +3055,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T04:32:06.899Z",
-      "lastSeenAt": "2026-12-06T12:12:21.414Z",
+      "lastSeenAt": "2026-12-07T13:49:33.770Z",
       "status": "online",
       "failures": 0
     },
@@ -3090,14 +3069,14 @@
       "tags": [],
       "icon": "assets/icons/ibexlang.org.svg",
       "score": 58,
-      "weight": 5.862727528317975,
+      "weight": 5.924795995797912,
       "source": [
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T18:37:56Z",
-      "lastSeenAt": "2026-12-06T12:12:21.672Z",
+      "lastSeenAt": "2026-12-07T13:49:33.783Z",
       "status": "online",
       "failures": 0
     },
@@ -3118,7 +3097,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T04:32:06.899Z",
-      "lastSeenAt": "2026-12-06T12:12:21.540Z",
+      "lastSeenAt": "2026-12-07T13:49:33.887Z",
       "status": "online",
       "failures": 0
     },
@@ -3139,7 +3118,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T17:53:53Z",
-      "lastSeenAt": "2026-12-06T12:12:21.632Z",
+      "lastSeenAt": "2026-12-07T13:49:33.915Z",
       "status": "online",
       "failures": 0
     },
@@ -3160,7 +3139,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:21.518Z",
+      "lastSeenAt": "2026-12-07T13:49:33.911Z",
       "status": "online",
       "failures": 0
     },
@@ -3181,7 +3160,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:12:22.266Z",
+      "lastSeenAt": "2026-12-07T13:49:34.608Z",
       "status": "online",
       "failures": 0
     },
@@ -3205,7 +3184,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:22.082Z",
+      "lastSeenAt": "2026-12-07T13:49:34.479Z",
       "status": "online",
       "failures": 0
     },
@@ -3229,7 +3208,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:21.738Z",
+      "lastSeenAt": "2026-12-07T13:49:34.004Z",
       "status": "online",
       "failures": 0
     },
@@ -3253,7 +3232,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:21.730Z",
+      "lastSeenAt": "2026-12-07T13:49:34.042Z",
       "status": "online",
       "failures": 0
     },
@@ -3272,9 +3251,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:21.837Z",
+      "lastSeenAt": "2026-12-07T13:49:34.344Z",
       "status": "online",
       "failures": 0
     },
@@ -3293,9 +3272,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:21.949Z",
+      "lastSeenAt": "2026-12-07T13:49:34.146Z",
       "status": "online",
       "failures": 0
     },
@@ -3316,7 +3295,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:23.588Z",
+      "lastSeenAt": "2026-12-07T13:49:36.387Z",
       "status": "online",
       "failures": 0
     },
@@ -3337,7 +3316,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T13:47:20Z",
-      "lastSeenAt": "2026-12-06T12:12:22.080Z",
+      "lastSeenAt": "2026-12-07T13:49:34.449Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:opsh.dev",
+      "url": "https://opsh.dev/",
+      "domain": "opsh.dev",
+      "title": "Opsh – A terminal AI assistant for Linux servers over SSH",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "coding-agent",
+      "tags": [],
+      "icon": "assets/icons/opsh.dev.png",
+      "score": 58,
+      "weight": 6.0102999566398125,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T17:20:26Z",
+      "lastSeenAt": "2026-12-07T13:49:34.371Z",
       "status": "online",
       "failures": 0
     },
@@ -3356,9 +3356,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:23.296Z",
+      "lastSeenAt": "2026-12-07T13:49:35.035Z",
       "status": "online",
       "failures": 0
     },
@@ -3379,7 +3379,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:22.096Z",
+      "lastSeenAt": "2026-12-07T13:49:34.520Z",
       "status": "online",
       "failures": 0
     },
@@ -3400,7 +3400,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T18:17:58Z",
-      "lastSeenAt": "2026-12-06T12:12:22.667Z",
+      "lastSeenAt": "2026-12-07T13:49:34.883Z",
       "status": "online",
       "failures": 0
     },
@@ -3424,7 +3424,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:22.605Z",
+      "lastSeenAt": "2026-12-07T13:49:34.936Z",
       "status": "online",
       "failures": 0
     },
@@ -3445,7 +3445,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:22.480Z",
+      "lastSeenAt": "2026-12-07T13:49:34.831Z",
       "status": "online",
       "failures": 0
     },
@@ -3466,7 +3466,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T13:10:44.683Z",
-      "lastSeenAt": "2026-12-06T12:12:22.549Z",
+      "lastSeenAt": "2026-12-07T13:49:34.802Z",
       "status": "online",
       "failures": 0
     },
@@ -3487,7 +3487,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T18:12:40Z",
-      "lastSeenAt": "2026-12-06T12:12:22.421Z",
+      "lastSeenAt": "2026-12-07T13:49:34.995Z",
       "status": "online",
       "failures": 0
     },
@@ -3508,7 +3508,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:24.796Z",
+      "lastSeenAt": "2026-12-07T13:49:36.874Z",
       "status": "online",
       "failures": 0
     },
@@ -3529,7 +3529,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T19:42:36Z",
-      "lastSeenAt": "2026-12-06T12:12:22.973Z",
+      "lastSeenAt": "2026-12-07T13:49:35.538Z",
       "status": "online",
       "failures": 0
     },
@@ -3538,7 +3538,7 @@
       "url": "https://cloud.siliconflow.com/models",
       "domain": "cloud.siliconflow.com",
       "title": "SiliconFlow",
-      "description": "SiliconFlow (China) 在 models.dev 收录 37 个模型，可通过 API 接入。",
+      "description": "SiliconFlow 在 models.dev 收录 57 个模型，可通过 API 接入。",
       "category": "token-gateway",
       "tags": [],
       "icon": "assets/icons/cloud.siliconflow.com.png",
@@ -3550,7 +3550,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T21:31:18.569Z",
-      "lastSeenAt": "2026-12-06T12:12:23.713Z",
+      "lastSeenAt": "2026-12-07T13:49:35.535Z",
       "status": "online",
       "failures": 0
     },
@@ -3559,7 +3559,7 @@
       "url": "https://cloud.tencent.com/document/product/1772/128947",
       "domain": "cloud.tencent.com",
       "title": "Tencent Coding Plan (China)",
-      "description": "Tencent Coding Plan (China) 在 models.dev 收录 1 个模型，可通过 API 接入。",
+      "description": "Tencent Token Plan 在 models.dev 收录 24 个模型，可通过 API 接入。",
       "category": "llm-provider",
       "tags": [],
       "icon": "assets/icons/cloud.tencent.com.ico",
@@ -3571,7 +3571,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:26.337Z",
+      "lastSeenAt": "2026-12-07T13:49:36.642Z",
       "status": "online",
       "failures": 0
     },
@@ -3595,7 +3595,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:23.442Z",
+      "lastSeenAt": "2026-12-07T13:49:35.332Z",
       "status": "online",
       "failures": 0
     },
@@ -3616,7 +3616,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:23.718Z",
+      "lastSeenAt": "2026-12-07T13:49:35.471Z",
       "status": "online",
       "failures": 0
     },
@@ -3641,7 +3641,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:23.801Z",
+      "lastSeenAt": "2026-12-07T13:49:35.694Z",
       "status": "online",
       "failures": 0
     },
@@ -3662,7 +3662,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:23.834Z",
+      "lastSeenAt": "2026-12-07T13:49:35.732Z",
       "status": "online",
       "failures": 0
     },
@@ -3686,7 +3686,7 @@
       "seeded": true,
       "isNew": false,
       "firstSeenAt": "2026-11-12T12:18:46.000Z",
-      "lastSeenAt": "2026-12-06T12:12:23.749Z",
+      "lastSeenAt": "2026-12-07T13:49:35.657Z",
       "status": "online",
       "failures": 0
     },
@@ -3707,7 +3707,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T18:10:26Z",
-      "lastSeenAt": "2026-12-06T12:12:23.940Z",
+      "lastSeenAt": "2026-12-07T13:49:35.681Z",
       "status": "online",
       "failures": 0
     },
@@ -3726,9 +3726,9 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T05:39:49Z",
-      "lastSeenAt": "2026-12-06T12:12:23.917Z",
+      "lastSeenAt": "2026-12-07T13:49:35.983Z",
       "status": "online",
       "failures": 0
     },
@@ -3749,16 +3749,16 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:24.369Z",
+      "lastSeenAt": "2026-12-07T13:49:36.371Z",
       "status": "online",
       "failures": 0
     },
     {
       "id": "host:cloud.google.com",
-      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/partner-models/claude",
+      "url": "https://cloud.google.com/vertex-ai",
       "domain": "cloud.google.com",
-      "title": "Vertex (Anthropic)",
-      "description": "Vertex (Anthropic) 在 models.dev 收录 17 个模型，可通过 API 接入。",
+      "title": "Vertex",
+      "description": "Vertex 在 models.dev 收录 53 个模型，可通过 API 接入。",
       "category": "llm-provider",
       "tags": [],
       "icon": "assets/icons/cloud.google.com.png",
@@ -3770,7 +3770,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:25.260Z",
+      "lastSeenAt": "2026-12-07T13:49:37.979Z",
       "status": "online",
       "failures": 0
     },
@@ -3791,7 +3791,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:12:24.262Z",
+      "lastSeenAt": "2026-12-07T13:49:36.063Z",
       "status": "online",
       "failures": 0
     },
@@ -3812,7 +3812,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T12:06:33Z",
-      "lastSeenAt": "2026-12-06T12:12:24.571Z",
+      "lastSeenAt": "2026-12-07T13:49:36.667Z",
       "status": "online",
       "failures": 0
     },
@@ -3833,7 +3833,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T02:52:45Z",
-      "lastSeenAt": "2026-12-06T12:12:24.519Z",
+      "lastSeenAt": "2026-12-07T13:49:36.985Z",
       "status": "online",
       "failures": 0
     },
@@ -3854,7 +3854,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:24.580Z",
+      "lastSeenAt": "2026-12-07T13:49:36.467Z",
       "status": "online",
       "failures": 0
     },
@@ -3875,7 +3875,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T21:20:57Z",
-      "lastSeenAt": "2026-12-06T12:12:24.749Z",
+      "lastSeenAt": "2026-12-07T13:49:37.219Z",
       "status": "online",
       "failures": 0
     },
@@ -3896,7 +3896,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-23T16:53:23Z",
-      "lastSeenAt": "2026-12-06T12:12:24.929Z",
+      "lastSeenAt": "2026-12-07T13:49:36.952Z",
       "status": "online",
       "failures": 0
     },
@@ -3917,7 +3917,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T12:53:12Z",
-      "lastSeenAt": "2026-12-06T12:12:24.667Z",
+      "lastSeenAt": "2026-12-07T13:49:36.614Z",
       "status": "online",
       "failures": 0
     },
@@ -3938,7 +3938,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T15:06:49Z",
-      "lastSeenAt": "2026-12-06T12:12:25.134Z",
+      "lastSeenAt": "2026-12-07T13:49:37.394Z",
       "status": "online",
       "failures": 0
     },
@@ -3959,7 +3959,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T17:14:41Z",
-      "lastSeenAt": "2026-12-06T12:12:24.742Z",
+      "lastSeenAt": "2026-12-07T13:49:36.765Z",
       "status": "online",
       "failures": 0
     },
@@ -3978,9 +3978,9 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T18:34:40Z",
-      "lastSeenAt": "2026-12-06T12:12:24.743Z",
+      "lastSeenAt": "2026-12-07T13:49:36.845Z",
       "status": "online",
       "failures": 0
     },
@@ -4001,7 +4001,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T12:59:53Z",
-      "lastSeenAt": "2026-12-06T12:12:25.377Z",
+      "lastSeenAt": "2026-12-07T13:49:37.572Z",
       "status": "online",
       "failures": 0
     },
@@ -4022,7 +4022,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T10:13:32Z",
-      "lastSeenAt": "2026-12-06T12:12:25.205Z",
+      "lastSeenAt": "2026-12-07T13:49:37.720Z",
       "status": "online",
       "failures": 0
     },
@@ -4043,7 +4043,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T22:29:07Z",
-      "lastSeenAt": "2026-12-06T12:12:25.376Z",
+      "lastSeenAt": "2026-12-07T13:49:37.614Z",
       "status": "online",
       "failures": 0
     },
@@ -4066,8 +4066,8 @@
       "firstSeenAt": "2026-11-24T23:55:22Z",
       "lastSeenAt": "2026-12-01T21:31:51.626Z",
       "status": "online",
-      "failures": 4,
-      "lastCheckedAt": "2026-12-06T12:12:25.088Z"
+      "failures": 5,
+      "lastCheckedAt": "2026-12-07T13:49:37.176Z"
     },
     {
       "id": "host:wordspies.com",
@@ -4086,7 +4086,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T01:42:07Z",
-      "lastSeenAt": "2026-12-06T12:12:25.136Z",
+      "lastSeenAt": "2026-12-07T13:49:37.198Z",
       "status": "online",
       "failures": 0
     },
@@ -4107,7 +4107,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T20:17:50Z",
-      "lastSeenAt": "2026-12-06T12:12:25.672Z",
+      "lastSeenAt": "2026-12-07T13:49:37.808Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:plannotator.ai",
+      "url": "https://plannotator.ai/inbox/review",
+      "domain": "plannotator.ai",
+      "title": "A dedicated inbox for code review",
+      "description": "Plannotator Inbox for Code Review is out & stable. Built and integrated over the past couple of months: - Risk…",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/plannotator.ai.png",
+      "score": 57,
+      "weight": 4.3979400086720375,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T20:31:28Z",
+      "lastSeenAt": "2026-12-07T13:49:37.234Z",
       "status": "online",
       "failures": 0
     },
@@ -4128,7 +4149,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T19:08:09Z",
-      "lastSeenAt": "2026-12-06T12:12:25.605Z",
+      "lastSeenAt": "2026-12-07T13:49:38.156Z",
       "status": "online",
       "failures": 0
     },
@@ -4149,7 +4170,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T19:55:32Z",
-      "lastSeenAt": "2026-12-06T12:12:25.565Z",
+      "lastSeenAt": "2026-12-07T13:49:38.562Z",
       "status": "online",
       "failures": 0
     },
@@ -4170,7 +4191,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-23T16:17:11Z",
-      "lastSeenAt": "2026-12-06T12:12:25.373Z",
+      "lastSeenAt": "2026-12-07T13:49:37.602Z",
       "status": "online",
       "failures": 0
     },
@@ -4191,7 +4212,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T01:01:35Z",
-      "lastSeenAt": "2026-12-06T12:12:25.791Z",
+      "lastSeenAt": "2026-12-07T13:49:37.903Z",
       "status": "online",
       "failures": 0
     },
@@ -4212,7 +4233,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T17:38:46Z",
-      "lastSeenAt": "2026-12-06T12:12:25.760Z",
+      "lastSeenAt": "2026-12-07T13:49:38.329Z",
       "status": "online",
       "failures": 0
     },
@@ -4233,7 +4254,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T20:03:04Z",
-      "lastSeenAt": "2026-12-06T12:12:25.917Z",
+      "lastSeenAt": "2026-12-07T13:49:38.302Z",
       "status": "online",
       "failures": 0
     },
@@ -4254,7 +4275,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T14:01:20Z",
-      "lastSeenAt": "2026-12-06T12:12:25.583Z",
+      "lastSeenAt": "2026-12-07T13:49:37.977Z",
       "status": "online",
       "failures": 0
     },
@@ -4275,28 +4296,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T02:55:29Z",
-      "lastSeenAt": "2026-12-06T12:12:25.905Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:ai.fissionagents.com",
-      "url": "https://ai.fissionagents.com/",
-      "domain": "ai.fissionagents.com",
-      "title": "A one-time $5 API pass for text,image,and audio models",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "ai-media",
-      "tags": [],
-      "icon": "assets/icons/ai.fissionagents.com.svg",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-22T19:05:58Z",
-      "lastSeenAt": "2026-12-06T12:12:25.741Z",
+      "lastSeenAt": "2026-12-07T13:49:38.379Z",
       "status": "online",
       "failures": 0
     },
@@ -4317,31 +4317,30 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T15:22:38Z",
-      "lastSeenAt": "2026-12-06T12:12:25.908Z",
+      "lastSeenAt": "2026-12-07T13:49:38.327Z",
       "status": "online",
       "failures": 0
     },
     {
-      "id": "host:smarchone.github.io",
-      "url": "https://smarchone.github.io/signals",
-      "domain": "smarchone.github.io",
-      "title": "A simple decision layer for coding agents",
-      "description": "memory workflow for decisions (why's & why not's)",
+      "id": "host:elyro.ai",
+      "url": "https://elyro.ai/",
+      "domain": "elyro.ai",
+      "title": "a simulated company with 5 months of history to test AI agents",
+      "description": "Hacker News 社区分享的 AI 项目。",
       "category": "agent-framework",
       "tags": [],
-      "icon": "assets/icons/smarchone.github.io.jpg",
+      "icon": "assets/icons/elyro.ai.png",
       "score": 57,
-      "weight": 3.9542425094393248,
+      "weight": 4.204119982655925,
       "source": [
         "hn"
       ],
       "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-22T19:14:59Z",
-      "lastSeenAt": "2026-12-06T12:12:25.904Z",
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T01:49:05Z",
+      "lastSeenAt": "2026-12-07T13:49:38.085Z",
       "status": "online",
-      "failures": 0,
-      "lastCheckedAt": "2026-11-27T12:44:50.529Z"
+      "failures": 0
     },
     {
       "id": "host:novyn.ai",
@@ -4360,28 +4359,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T00:21:36Z",
-      "lastSeenAt": "2026-12-06T12:12:25.978Z",
+      "lastSeenAt": "2026-12-07T13:49:38.236Z",
       "status": "online",
       "failures": 0
     },
     {
-      "id": "github:buberlo/aaf-gate",
-      "url": "https://github.com/buberlo/aaf-gate",
+      "id": "github:libpanto/libpanto",
+      "url": "https://github.com/libpanto/libpanto",
       "domain": "github.com",
-      "title": "Aaf-gate – policy gate and kill switch for existing agent runtimes",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "agent-framework",
+      "title": "A standalone, zero-dependency, lossless MIME processing library",
+      "description": "Hey, I wanted to share the MIME parsing and editing library I've been working on - libpanto. It's implemented …",
+      "category": "ai-tool",
       "tags": [],
-      "icon": "assets/icons/github-buberlo-aaf-gate.jpg",
+      "icon": "assets/icons/github-libpanto-libpanto.png",
       "score": 57,
-      "weight": 4.204119982655925,
+      "weight": 3.9542425094393248,
       "source": [
         "hn"
       ],
       "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-22T22:17:07Z",
-      "lastSeenAt": "2026-12-06T12:12:26.284Z",
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T21:53:17Z",
+      "lastSeenAt": "2026-12-07T13:49:38.668Z",
       "status": "online",
       "failures": 0
     },
@@ -4402,7 +4401,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T13:56:11.997Z",
-      "lastSeenAt": "2026-12-06T12:12:26.287Z",
+      "lastSeenAt": "2026-12-07T13:49:39.301Z",
       "status": "online",
       "failures": 0
     },
@@ -4423,7 +4422,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T13:41:48Z",
-      "lastSeenAt": "2026-12-06T12:12:26.155Z",
+      "lastSeenAt": "2026-12-07T13:49:38.566Z",
       "status": "online",
       "failures": 0
     },
@@ -4444,7 +4443,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T21:31:18.569Z",
-      "lastSeenAt": "2026-12-06T12:12:26.392Z",
+      "lastSeenAt": "2026-12-07T13:49:38.713Z",
       "status": "online",
       "failures": 0
     },
@@ -4465,7 +4464,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T18:59:21Z",
-      "lastSeenAt": "2026-12-06T12:12:26.373Z",
+      "lastSeenAt": "2026-12-07T13:49:39.060Z",
       "status": "online",
       "failures": 0
     },
@@ -4486,7 +4485,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T17:45:30Z",
-      "lastSeenAt": "2026-12-06T12:12:26.134Z",
+      "lastSeenAt": "2026-12-07T13:49:38.648Z",
       "status": "online",
       "failures": 0
     },
@@ -4507,7 +4506,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T10:00:11Z",
-      "lastSeenAt": "2026-12-06T12:12:26.475Z",
+      "lastSeenAt": "2026-12-07T13:49:39.112Z",
       "status": "online",
       "failures": 0
     },
@@ -4528,7 +4527,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T23:53:33Z",
-      "lastSeenAt": "2026-12-06T12:12:26.558Z",
+      "lastSeenAt": "2026-12-07T13:49:39.160Z",
       "status": "online",
       "failures": 0
     },
@@ -4551,6 +4550,28 @@
       "firstSeenAt": "2026-12-03T19:36:42Z",
       "lastSeenAt": "2026-12-06T12:12:26.627Z",
       "status": "online",
+      "failures": 1,
+      "lastCheckedAt": "2026-12-07T13:49:39.056Z"
+    },
+    {
+      "id": "github:seunggabi/jetbrains-agent-tabs",
+      "url": "https://github.com/seunggabi/jetbrains-agent-tabs",
+      "domain": "github.com",
+      "title": "Agent Tabs – see which coding agent needs you, in IntelliJ tabs",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "coding-agent",
+      "tags": [],
+      "icon": "assets/icons/github-seunggabi-jetbrains-agent-tabs.jpg",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T12:21:13Z",
+      "lastSeenAt": "2026-12-07T13:49:39.208Z",
+      "status": "online",
       "failures": 0
     },
     {
@@ -4570,28 +4591,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T02:06:09Z",
-      "lastSeenAt": "2026-12-06T12:12:26.675Z",
+      "lastSeenAt": "2026-12-07T13:49:39.320Z",
       "status": "online",
       "failures": 0
     },
     {
-      "id": "github:agentde/agentde",
-      "url": "https://github.com/AgentDE/agentde",
+      "id": "github:skyxu-001/agent-keyring",
+      "url": "https://github.com/Skyxu-001/agent-keyring",
       "domain": "github.com",
-      "title": "AgentDE – A small, native macOS home for your terminal agents",
+      "title": "Agent-keyring – my AI agent needs my typed approval to touch prod",
       "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "coding-agent",
+      "category": "agent-framework",
       "tags": [],
-      "icon": "assets/icons/github-agentde-agentde.png",
+      "icon": "assets/icons/github-skyxu-001-agent-keyring.jpg",
       "score": 57,
-      "weight": 3.6020599913279625,
+      "weight": 4.204119982655925,
       "source": [
         "hn"
       ],
       "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-23T00:38:37Z",
-      "lastSeenAt": "2026-12-06T12:12:27.108Z",
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T05:25:09Z",
+      "lastSeenAt": "2026-12-07T13:49:39.349Z",
       "status": "online",
       "failures": 0
     },
@@ -4612,7 +4633,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T23:09:38Z",
-      "lastSeenAt": "2026-12-06T12:12:26.646Z",
+      "lastSeenAt": "2026-12-07T13:49:39.693Z",
       "status": "online",
       "failures": 0
     },
@@ -4633,7 +4654,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T20:55:36Z",
-      "lastSeenAt": "2026-12-06T12:12:26.500Z",
+      "lastSeenAt": "2026-12-07T13:49:39.237Z",
       "status": "online",
       "failures": 0
     },
@@ -4654,7 +4675,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T12:24:19Z",
-      "lastSeenAt": "2026-12-06T12:12:26.805Z",
+      "lastSeenAt": "2026-12-07T13:49:39.842Z",
       "status": "online",
       "failures": 0
     },
@@ -4675,7 +4696,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T17:30:27Z",
-      "lastSeenAt": "2026-12-06T12:12:26.918Z",
+      "lastSeenAt": "2026-12-07T13:49:39.480Z",
       "status": "online",
       "failures": 0
     },
@@ -4696,7 +4717,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T02:43:07Z",
-      "lastSeenAt": "2026-12-06T12:12:26.920Z",
+      "lastSeenAt": "2026-12-07T13:49:40.033Z",
       "status": "online",
       "failures": 0
     },
@@ -4717,7 +4738,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T22:22:50Z",
-      "lastSeenAt": "2026-12-06T12:12:27.052Z",
+      "lastSeenAt": "2026-12-07T13:49:39.917Z",
       "status": "online",
       "failures": 0
     },
@@ -4738,7 +4759,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T19:08:37Z",
-      "lastSeenAt": "2026-12-06T12:12:27.097Z",
+      "lastSeenAt": "2026-12-07T13:49:39.989Z",
       "status": "online",
       "failures": 0
     },
@@ -4759,7 +4780,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T19:45:46Z",
-      "lastSeenAt": "2026-12-06T12:12:26.847Z",
+      "lastSeenAt": "2026-12-07T13:49:39.514Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:agum.com",
+      "url": "https://agum.com/",
+      "domain": "agum.com",
+      "title": "Agum – A Good User Messenger",
+      "description": "Hi all, this is just a fun side project of something I wish existed this era. Sometimes I have files to send/r…",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/agum.com.png",
+      "score": 57,
+      "weight": 4.3979400086720375,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T23:57:47Z",
+      "lastSeenAt": "2026-12-07T13:49:39.584Z",
       "status": "online",
       "failures": 0
     },
@@ -4780,7 +4822,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T15:04:12Z",
-      "lastSeenAt": "2026-12-06T12:12:27.423Z",
+      "lastSeenAt": "2026-12-07T13:49:40.260Z",
       "status": "online",
       "failures": 0
     },
@@ -4801,7 +4843,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T14:39:23Z",
-      "lastSeenAt": "2026-12-06T12:12:27.270Z",
+      "lastSeenAt": "2026-12-07T13:49:40.079Z",
       "status": "online",
       "failures": 0
     },
@@ -4822,7 +4864,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T02:29:55Z",
-      "lastSeenAt": "2026-12-06T12:12:27.197Z",
+      "lastSeenAt": "2026-12-07T13:49:39.801Z",
       "status": "online",
       "failures": 0
     },
@@ -4843,7 +4885,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T22:36:34Z",
-      "lastSeenAt": "2026-12-06T12:12:27.148Z",
+      "lastSeenAt": "2026-12-07T13:49:39.911Z",
       "status": "online",
       "failures": 0
     },
@@ -4864,7 +4906,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T17:39:52Z",
-      "lastSeenAt": "2026-12-06T12:12:27.223Z",
+      "lastSeenAt": "2026-12-07T13:49:40.049Z",
       "status": "online",
       "failures": 0
     },
@@ -4883,9 +4925,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:27.683Z",
+      "lastSeenAt": "2026-12-07T13:49:40.338Z",
       "status": "online",
       "failures": 0
     },
@@ -4906,7 +4948,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T16:51:46Z",
-      "lastSeenAt": "2026-12-06T12:12:27.379Z",
+      "lastSeenAt": "2026-12-07T13:49:40.291Z",
       "status": "online",
       "failures": 0
     },
@@ -4927,7 +4969,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T17:08:37Z",
-      "lastSeenAt": "2026-12-06T12:12:27.576Z",
+      "lastSeenAt": "2026-12-07T13:49:40.575Z",
       "status": "online",
       "failures": 0
     },
@@ -4948,7 +4990,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T15:49:15Z",
-      "lastSeenAt": "2026-12-06T12:12:27.568Z",
+      "lastSeenAt": "2026-12-07T13:49:40.562Z",
       "status": "online",
       "failures": 0
     },
@@ -4967,9 +5009,9 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:12:27.257Z",
+      "lastSeenAt": "2026-12-07T13:49:40.257Z",
       "status": "online",
       "failures": 0
     },
@@ -4990,7 +5032,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T15:54:05Z",
-      "lastSeenAt": "2026-12-06T12:12:27.556Z",
+      "lastSeenAt": "2026-12-07T13:49:40.244Z",
       "status": "online",
       "failures": 0
     },
@@ -5011,7 +5053,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T04:32:06.899Z",
-      "lastSeenAt": "2026-12-06T12:12:27.498Z",
+      "lastSeenAt": "2026-12-07T13:49:40.416Z",
       "status": "online",
       "failures": 0
     },
@@ -5030,9 +5072,9 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T06:42:00Z",
-      "lastSeenAt": "2026-12-06T12:12:27.688Z",
+      "lastSeenAt": "2026-12-07T13:49:40.927Z",
       "status": "online",
       "failures": 0
     },
@@ -5053,7 +5095,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T13:07:11Z",
-      "lastSeenAt": "2026-12-06T12:12:27.566Z",
+      "lastSeenAt": "2026-12-07T13:49:40.586Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:docs.aixy-gateway.com",
+      "url": "https://docs.aixy-gateway.com/integrations/overview",
+      "domain": "docs.aixy-gateway.com",
+      "title": "Aixy",
+      "description": "Aixy 在 models.dev 收录 13 个模型，可通过 API 接入。",
+      "category": "llm-provider",
+      "tags": [],
+      "icon": "assets/icons/docs.aixy-gateway.com.png",
+      "score": 57,
+      "weight": 4.292256071356476,
+      "source": [
+        "models.dev"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T13:49:08.895Z",
+      "lastSeenAt": "2026-12-07T13:49:40.314Z",
       "status": "online",
       "failures": 0
     },
@@ -5074,7 +5137,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T01:23:55Z",
-      "lastSeenAt": "2026-12-06T12:12:28.008Z",
+      "lastSeenAt": "2026-12-07T13:49:40.914Z",
       "status": "online",
       "failures": 0
     },
@@ -5095,7 +5158,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T13:11:02Z",
-      "lastSeenAt": "2026-12-06T12:12:27.672Z",
+      "lastSeenAt": "2026-12-07T13:49:40.499Z",
       "status": "online",
       "failures": 0
     },
@@ -5116,7 +5179,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:29.227Z",
+      "lastSeenAt": "2026-12-07T13:49:41.678Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "github:maxingaussian/all-in-1-swarm",
+      "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
+      "domain": "github.com",
+      "title": "All-in-1-swarm – 12 model providers inside Antigravity's /swarm",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/github-maxingaussian-all-in-1-swarm.jpg",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T11:55:49Z",
+      "lastSeenAt": "2026-12-07T13:49:41.076Z",
       "status": "online",
       "failures": 0
     },
@@ -5137,7 +5221,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T22:06:00Z",
-      "lastSeenAt": "2026-12-06T12:12:28.092Z",
+      "lastSeenAt": "2026-12-07T13:49:41.027Z",
       "status": "online",
       "failures": 0
     },
@@ -5158,7 +5242,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:27.813Z",
+      "lastSeenAt": "2026-12-07T13:49:40.714Z",
       "status": "online",
       "failures": 0
     },
@@ -5179,7 +5263,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:12:28.111Z",
+      "lastSeenAt": "2026-12-07T13:49:40.965Z",
       "status": "online",
       "failures": 0
     },
@@ -5200,7 +5284,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T17:54:18Z",
-      "lastSeenAt": "2026-12-06T12:12:27.790Z",
+      "lastSeenAt": "2026-12-07T13:49:40.756Z",
       "status": "online",
       "failures": 0
     },
@@ -5221,7 +5305,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-23T18:04:34Z",
-      "lastSeenAt": "2026-12-06T12:12:28.208Z",
+      "lastSeenAt": "2026-12-07T13:49:41.107Z",
       "status": "online",
       "failures": 0
     },
@@ -5242,7 +5326,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T19:49:52Z",
-      "lastSeenAt": "2026-12-06T12:12:28.634Z",
+      "lastSeenAt": "2026-12-07T13:49:41.977Z",
       "status": "online",
       "failures": 0
     },
@@ -5263,7 +5347,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T15:58:04Z",
-      "lastSeenAt": "2026-12-06T12:12:28.368Z",
+      "lastSeenAt": "2026-12-07T13:49:41.473Z",
       "status": "online",
       "failures": 0
     },
@@ -5284,7 +5368,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:28.452Z",
+      "lastSeenAt": "2026-12-07T13:49:41.451Z",
       "status": "online",
       "failures": 0
     },
@@ -5305,28 +5389,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T15:49:30Z",
-      "lastSeenAt": "2026-12-06T12:12:28.627Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:apex-engine-dev/apex-verify",
-      "url": "https://github.com/apex-engine-dev/apex-verify",
-      "domain": "github.com",
-      "title": "Apex verify – an independent model writes the checks your AI skipped",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/github-apex-engine-dev-apex-verify.png",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-23T11:55:06Z",
-      "lastSeenAt": "2026-12-06T12:12:28.551Z",
+      "lastSeenAt": "2026-12-07T13:49:41.567Z",
       "status": "online",
       "failures": 0
     },
@@ -5347,7 +5410,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T05:27:07Z",
-      "lastSeenAt": "2026-12-06T12:12:28.224Z",
+      "lastSeenAt": "2026-12-07T13:49:41.191Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:docs.arcee.ai",
+      "url": "https://docs.arcee.ai/",
+      "domain": "docs.arcee.ai",
+      "title": "Arcee",
+      "description": "Arcee 在 models.dev 收录 11 个模型，可通过 API 接入。",
+      "category": "llm-provider",
+      "tags": [],
+      "icon": "assets/icons/docs.arcee.ai.png",
+      "score": 57,
+      "weight": 4.15836249209525,
+      "source": [
+        "models.dev"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T13:49:08.895Z",
+      "lastSeenAt": "2026-12-07T13:49:41.226Z",
       "status": "online",
       "failures": 0
     },
@@ -5368,7 +5452,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T03:46:40Z",
-      "lastSeenAt": "2026-12-06T12:12:28.831Z",
+      "lastSeenAt": "2026-12-07T13:49:42.005Z",
       "status": "online",
       "failures": 0,
       "lastCheckedAt": "2026-11-26T12:51:25.757Z"
@@ -5390,7 +5474,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:19:14Z",
-      "lastSeenAt": "2026-12-06T12:12:28.523Z",
+      "lastSeenAt": "2026-12-07T13:49:41.408Z",
       "status": "online",
       "failures": 0
     },
@@ -5411,7 +5495,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T22:37:37Z",
-      "lastSeenAt": "2026-12-06T12:12:28.903Z",
+      "lastSeenAt": "2026-12-07T13:49:41.907Z",
       "status": "online",
       "failures": 0
     },
@@ -5432,7 +5516,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T04:10:12Z",
-      "lastSeenAt": "2026-12-06T12:12:28.692Z",
+      "lastSeenAt": "2026-12-07T13:49:41.724Z",
       "status": "online",
       "failures": 0
     },
@@ -5453,7 +5537,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T11:53:20Z",
-      "lastSeenAt": "2026-12-06T12:12:29.071Z",
+      "lastSeenAt": "2026-12-07T13:49:42.087Z",
       "status": "online",
       "failures": 0
     },
@@ -5474,7 +5558,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T21:06:10Z",
-      "lastSeenAt": "2026-12-06T12:12:28.996Z",
+      "lastSeenAt": "2026-12-07T13:49:42.110Z",
       "status": "online",
       "failures": 0
     },
@@ -5495,7 +5579,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T21:31:24Z",
-      "lastSeenAt": "2026-12-06T12:12:28.842Z",
+      "lastSeenAt": "2026-12-07T13:49:41.664Z",
       "status": "online",
       "failures": 0
     },
@@ -5516,7 +5600,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:12:29.382Z",
+      "lastSeenAt": "2026-12-07T13:49:42.044Z",
       "status": "online",
       "failures": 0
     },
@@ -5537,7 +5621,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T10:45:38Z",
-      "lastSeenAt": "2026-12-06T12:12:28.967Z",
+      "lastSeenAt": "2026-12-07T13:49:41.904Z",
       "status": "online",
       "failures": 0
     },
@@ -5558,7 +5642,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T16:05:35Z",
-      "lastSeenAt": "2026-12-06T12:12:29.219Z",
+      "lastSeenAt": "2026-12-07T13:49:42.450Z",
       "status": "online",
       "failures": 0
     },
@@ -5579,7 +5663,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T18:27:02Z",
-      "lastSeenAt": "2026-12-06T12:12:30.670Z",
+      "lastSeenAt": "2026-12-07T13:49:42.774Z",
       "status": "online",
       "failures": 0
     },
@@ -5600,7 +5684,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T12:53:18Z",
-      "lastSeenAt": "2026-12-06T12:12:29.220Z",
+      "lastSeenAt": "2026-12-07T13:49:42.177Z",
       "status": "online",
       "failures": 0
     },
@@ -5621,7 +5705,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:29.121Z",
+      "lastSeenAt": "2026-12-07T13:49:42.148Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:bayang.adhikasp.id",
+      "url": "https://bayang.adhikasp.id/",
+      "domain": "bayang.adhikasp.id",
+      "title": "Bayang – discardable agent runtime in the browser",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "agent-framework",
+      "tags": [],
+      "icon": "assets/icons/bayang.adhikasp.id.png",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T10:41:24Z",
+      "lastSeenAt": "2026-12-07T13:49:50.595Z",
       "status": "online",
       "failures": 0
     },
@@ -5642,7 +5747,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T12:54:02Z",
-      "lastSeenAt": "2026-12-06T12:12:29.620Z",
+      "lastSeenAt": "2026-12-07T13:49:42.570Z",
       "status": "online",
       "failures": 0
     },
@@ -5663,7 +5768,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T07:51:35Z",
-      "lastSeenAt": "2026-12-06T12:12:29.598Z",
+      "lastSeenAt": "2026-12-07T13:49:42.899Z",
       "status": "online",
       "failures": 0
     },
@@ -5684,7 +5789,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-26T17:05:53Z",
-      "lastSeenAt": "2026-12-06T12:12:29.841Z",
+      "lastSeenAt": "2026-12-07T13:49:43.201Z",
       "status": "online",
       "failures": 0
     },
@@ -5705,7 +5810,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-23T20:05:02Z",
-      "lastSeenAt": "2026-12-06T12:12:29.454Z",
+      "lastSeenAt": "2026-12-07T13:49:42.455Z",
       "status": "online",
       "failures": 0
     },
@@ -5726,7 +5831,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T10:36:29Z",
-      "lastSeenAt": "2026-12-06T12:12:29.724Z",
+      "lastSeenAt": "2026-12-07T13:49:42.942Z",
       "status": "online",
       "failures": 0
     },
@@ -5747,28 +5852,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T14:46:24Z",
-      "lastSeenAt": "2026-12-06T12:12:29.682Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:plantsresearch.pro",
-      "url": "https://plantsresearch.pro/chess-lab",
-      "domain": "plantsresearch.pro",
-      "title": "Biohacking in Chess – can coffee make you a better player?",
-      "description": "In short: For the past few years, I've been building a biohacking platform called Plants Research Pro (PRP), d…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/plantsresearch.pro.png",
-      "score": 57,
-      "weight": 4.3979400086720375,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-23T01:38:39Z",
-      "lastSeenAt": "2026-12-06T12:12:29.527Z",
+      "lastSeenAt": "2026-12-07T13:49:42.854Z",
       "status": "online",
       "failures": 0
     },
@@ -5789,7 +5873,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:16:09Z",
-      "lastSeenAt": "2026-12-06T12:12:29.762Z",
+      "lastSeenAt": "2026-12-07T13:49:42.836Z",
       "status": "online",
       "failures": 0
     },
@@ -5810,7 +5894,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T11:18:13Z",
-      "lastSeenAt": "2026-12-06T12:12:29.676Z",
+      "lastSeenAt": "2026-12-07T13:49:42.693Z",
       "status": "online",
       "failures": 0
     },
@@ -5831,7 +5915,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:29.986Z",
+      "lastSeenAt": "2026-12-07T13:49:43.092Z",
       "status": "online",
       "failures": 0
     },
@@ -5852,7 +5936,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T14:03:27Z",
-      "lastSeenAt": "2026-12-06T12:12:29.902Z",
+      "lastSeenAt": "2026-12-07T13:49:43.099Z",
       "status": "online",
       "failures": 0
     },
@@ -5873,7 +5957,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T17:55:33Z",
-      "lastSeenAt": "2026-12-06T12:12:30.301Z",
+      "lastSeenAt": "2026-12-07T13:49:43.567Z",
       "status": "online",
       "failures": 0
     },
@@ -5894,7 +5978,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T15:24:43Z",
-      "lastSeenAt": "2026-12-06T12:12:30.216Z",
+      "lastSeenAt": "2026-12-07T13:49:43.820Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:broodagent.com",
+      "url": "https://broodagent.com/",
+      "domain": "broodagent.com",
+      "title": "Brood Agent – A code-mode RLM harness built on Elixir",
+      "description": "Hey all, I just open sourced a TUI harness I've been using as a daily driver for the last few months named Bro…",
+      "category": "agent-framework",
+      "tags": [],
+      "icon": "assets/icons/broodagent.com.png",
+      "score": 57,
+      "weight": 4.690196080028514,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T20:11:18Z",
+      "lastSeenAt": "2026-12-07T13:49:42.990Z",
       "status": "online",
       "failures": 0
     },
@@ -5915,7 +6020,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T15:48:23Z",
-      "lastSeenAt": "2026-12-06T12:12:30.266Z",
+      "lastSeenAt": "2026-12-07T13:49:43.662Z",
       "status": "online",
       "failures": 0
     },
@@ -5936,7 +6041,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-23T21:39:57Z",
-      "lastSeenAt": "2026-12-06T12:12:30.566Z",
+      "lastSeenAt": "2026-12-07T13:49:43.780Z",
       "status": "online",
       "failures": 0
     },
@@ -5955,9 +6060,9 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T01:47:49Z",
-      "lastSeenAt": "2026-12-06T12:12:30.057Z",
+      "lastSeenAt": "2026-12-07T13:49:43.352Z",
       "status": "online",
       "failures": 0
     },
@@ -5978,7 +6083,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T11:10:40Z",
-      "lastSeenAt": "2026-12-06T12:12:30.488Z",
+      "lastSeenAt": "2026-12-07T13:49:43.767Z",
       "status": "online",
       "failures": 0
     },
@@ -5999,7 +6104,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T08:27:55Z",
-      "lastSeenAt": "2026-12-06T12:12:30.150Z",
+      "lastSeenAt": "2026-12-07T13:49:43.357Z",
       "status": "online",
       "failures": 0
     },
@@ -6020,7 +6125,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T11:43:49Z",
-      "lastSeenAt": "2026-12-06T12:12:30.211Z",
+      "lastSeenAt": "2026-12-07T13:49:43.715Z",
       "status": "online",
       "failures": 0
     },
@@ -6041,7 +6146,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T13:45:10Z",
-      "lastSeenAt": "2026-12-06T12:12:30.561Z",
+      "lastSeenAt": "2026-12-07T13:49:43.935Z",
       "status": "online",
       "failures": 0
     },
@@ -6062,7 +6167,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T15:01:20Z",
-      "lastSeenAt": "2026-12-06T12:12:30.345Z",
+      "lastSeenAt": "2026-12-07T13:49:43.697Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "github:manili/buttersim",
+      "url": "https://github.com/manili/ButterSim",
+      "domain": "github.com",
+      "title": "ButterSim – RTL simulation accelerator built with Gemini",
+      "description": "Hi HN, Over the past year I've been building ButterSim, a HW/SW platform for accelerating RTL simulation inspi…",
+      "category": "llm-provider",
+      "tags": [],
+      "icon": "assets/icons/github-manili-buttersim.jpg",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T17:38:53Z",
+      "lastSeenAt": "2026-12-07T13:49:44.335Z",
       "status": "online",
       "failures": 0
     },
@@ -6083,7 +6209,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T17:21:40Z",
-      "lastSeenAt": "2026-12-06T12:12:30.423Z",
+      "lastSeenAt": "2026-12-07T13:49:43.860Z",
       "status": "online",
       "failures": 0
     },
@@ -6104,7 +6230,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-05T12:14:17.662Z",
-      "lastSeenAt": "2026-12-06T12:12:31.403Z",
+      "lastSeenAt": "2026-12-07T13:49:45.364Z",
       "status": "online",
       "failures": 0
     },
@@ -6125,7 +6251,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T01:24:43Z",
-      "lastSeenAt": "2026-12-06T12:12:30.567Z",
+      "lastSeenAt": "2026-12-07T13:49:44.196Z",
       "status": "online",
       "failures": 0
     },
@@ -6146,7 +6272,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T20:27:10Z",
-      "lastSeenAt": "2026-12-06T12:12:30.947Z",
+      "lastSeenAt": "2026-12-07T13:49:44.328Z",
       "status": "online",
       "failures": 0
     },
@@ -6167,7 +6293,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T15:26:17Z",
-      "lastSeenAt": "2026-12-06T12:12:30.536Z",
+      "lastSeenAt": "2026-12-07T13:49:43.944Z",
       "status": "online",
       "failures": 0
     },
@@ -6188,7 +6314,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T19:47:14Z",
-      "lastSeenAt": "2026-12-06T12:12:30.720Z",
+      "lastSeenAt": "2026-12-07T13:49:44.290Z",
       "status": "online",
       "failures": 0
     },
@@ -6209,7 +6335,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T17:24:19Z",
-      "lastSeenAt": "2026-12-06T12:12:30.785Z",
+      "lastSeenAt": "2026-12-07T13:49:44.269Z",
       "status": "online",
       "failures": 0
     },
@@ -6230,7 +6356,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T23:05:17Z",
-      "lastSeenAt": "2026-12-06T12:12:31.352Z",
+      "lastSeenAt": "2026-12-07T13:49:44.081Z",
       "status": "online",
       "failures": 0
     },
@@ -6249,9 +6375,9 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T16:49:04Z",
-      "lastSeenAt": "2026-12-06T12:12:30.985Z",
+      "lastSeenAt": "2026-12-07T13:49:44.555Z",
       "status": "online",
       "failures": 0
     },
@@ -6272,7 +6398,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-01T21:44:21Z",
-      "lastSeenAt": "2026-12-06T12:12:31.084Z",
+      "lastSeenAt": "2026-12-07T13:49:44.886Z",
       "status": "online",
       "failures": 0
     },
@@ -6293,7 +6419,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T13:31:07Z",
-      "lastSeenAt": "2026-12-06T12:12:31.274Z",
+      "lastSeenAt": "2026-12-07T13:49:44.927Z",
       "status": "online",
       "failures": 0
     },
@@ -6314,7 +6440,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T16:49:21Z",
-      "lastSeenAt": "2026-12-06T12:12:30.833Z",
+      "lastSeenAt": "2026-12-07T13:49:44.394Z",
       "status": "online",
       "failures": 0
     },
@@ -6323,19 +6449,19 @@
       "url": "https://hyper.charm.land/",
       "domain": "hyper.charm.land",
       "title": "Charm Hyper",
-      "description": "Charm Hyper 在 models.dev 收录 19 个模型，可通过 API 接入。",
+      "description": "Charm Hyper 在 models.dev 收录 20 个模型，可通过 API 接入。",
       "category": "llm-provider",
       "tags": [],
       "icon": "assets/icons/hyper.charm.land.ico",
       "score": 57,
-      "weight": 4.6020599913279625,
+      "weight": 4.644438589467839,
       "source": [
         "models.dev"
       ],
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-29T12:10:33.356Z",
-      "lastSeenAt": "2026-12-06T12:12:31.002Z",
+      "lastSeenAt": "2026-12-07T13:49:44.478Z",
       "status": "online",
       "failures": 0
     },
@@ -6356,7 +6482,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T13:03:34Z",
-      "lastSeenAt": "2026-12-06T12:12:31.312Z",
+      "lastSeenAt": "2026-12-07T13:49:45.003Z",
       "status": "online",
       "failures": 0
     },
@@ -6377,7 +6503,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-28T11:58:27.780Z",
-      "lastSeenAt": "2026-12-06T12:12:31.420Z",
+      "lastSeenAt": "2026-12-07T13:49:46.189Z",
       "status": "online",
       "failures": 0
     },
@@ -6398,7 +6524,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-24T22:13:47Z",
-      "lastSeenAt": "2026-12-06T12:12:31.258Z",
+      "lastSeenAt": "2026-12-07T13:49:44.882Z",
       "status": "online",
       "failures": 0
     },
@@ -6419,7 +6545,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T07:23:06Z",
-      "lastSeenAt": "2026-12-06T12:12:31.536Z",
+      "lastSeenAt": "2026-12-07T13:49:45.233Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:cheyx.net",
+      "url": "https://cheyx.net/",
+      "domain": "cheyx.net",
+      "title": "CheyX – six AI models answer the same question and grade each other",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/cheyx.net.png",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T12:19:42Z",
+      "lastSeenAt": "2026-12-07T13:49:45.136Z",
       "status": "online",
       "failures": 0
     },
@@ -6440,7 +6587,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T17:30:21Z",
-      "lastSeenAt": "2026-12-06T12:12:31.544Z",
+      "lastSeenAt": "2026-12-07T13:49:45.590Z",
       "status": "online",
       "failures": 0
     },
@@ -6461,7 +6608,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-06T12:12:31.433Z",
+      "lastSeenAt": "2026-12-07T13:49:45.007Z",
       "status": "online",
       "failures": 0
     },
@@ -6482,7 +6629,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T17:31:45Z",
-      "lastSeenAt": "2026-12-06T12:12:31.773Z",
+      "lastSeenAt": "2026-12-07T13:49:45.195Z",
       "status": "online",
       "failures": 0
     },
@@ -6503,7 +6650,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T12:28:29Z",
-      "lastSeenAt": "2026-12-06T12:12:31.513Z",
+      "lastSeenAt": "2026-12-07T13:49:45.175Z",
       "status": "online",
       "failures": 0
     },
@@ -6524,7 +6671,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-02T18:48:26Z",
-      "lastSeenAt": "2026-12-06T12:12:31.843Z",
+      "lastSeenAt": "2026-12-07T13:49:45.737Z",
       "status": "online",
       "failures": 0
     },
@@ -6545,7 +6692,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T14:07:38Z",
-      "lastSeenAt": "2026-12-06T12:12:31.764Z",
+      "lastSeenAt": "2026-12-07T13:49:45.748Z",
       "status": "online",
       "failures": 0
     },
@@ -6566,7 +6713,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-27T19:52:07Z",
-      "lastSeenAt": "2026-12-06T12:12:31.735Z",
+      "lastSeenAt": "2026-12-07T13:49:45.344Z",
       "status": "online",
       "failures": 0
     },
@@ -6587,7 +6734,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-25T17:58:33Z",
-      "lastSeenAt": "2026-12-06T12:12:31.722Z",
+      "lastSeenAt": "2026-12-07T13:49:45.557Z",
       "status": "online",
       "failures": 0
     },
@@ -6608,7 +6755,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T19:58:34Z",
-      "lastSeenAt": "2026-12-06T12:12:31.877Z",
+      "lastSeenAt": "2026-12-07T13:49:45.818Z",
       "status": "online",
       "failures": 0
     },
@@ -6629,7 +6776,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:12:31.797Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -6676,27 +6823,6 @@
       "failures": 0
     },
     {
-      "id": "host:cloudcode.one",
-      "url": "https://cloudcode.one/",
-      "domain": "cloudcode.one",
-      "title": "CloudCode.ONE",
-      "description": "CloudCode.ONE 在 models.dev 收录 5 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/cloudcode.one.svg",
-      "score": 57,
-      "weight": 3.690196080028514,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-23T13:10:34.028Z",
-      "lastSeenAt": "2026-12-06T12:12:32.179Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
       "id": "host:cloudswap.ai",
       "url": "https://cloudswap.ai/",
       "domain": "cloudswap.ai",
@@ -6718,6 +6844,27 @@
       "failures": 0
     },
     {
+      "id": "github:bhanuj-ai/context-coherence",
+      "url": "https://github.com/Bhanuj-AI/context-coherence",
+      "domain": "github.com",
+      "title": "CO2 – Incremental computation for AI agents",
+      "description": "Incremental computation and context coherence for AI agents",
+      "category": "agent-framework",
+      "tags": [],
+      "icon": "assets/icons/github-bhanuj-ai-context-coherence.png",
+      "score": 57,
+      "weight": 3.9542425094393248,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T11:13:15Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
       "id": "github:orkestralai/codesignflo",
       "url": "https://github.com/orkestralai/codesignflo",
       "domain": "github.com",
@@ -6735,27 +6882,6 @@
       "isNew": false,
       "firstSeenAt": "2026-11-27T14:48:13Z",
       "lastSeenAt": "2026-12-06T12:12:32.236Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:codex-config/codexed",
-      "url": "https://github.com/codex-config/codexed",
-      "domain": "github.com",
-      "title": "Codexed – A local settings editor for Codex CLI",
-      "description": "I wanted an easier way to manage my Codex config. Editing config.toml by hand works, but I don't remember whic…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/github-codex-config-codexed.png",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-23T03:58:14Z",
-      "lastSeenAt": "2026-12-06T12:12:32.442Z",
       "status": "online",
       "failures": 0
     },
@@ -6886,6 +7012,27 @@
       "failures": 0
     },
     {
+      "id": "host:pandause.dev",
+      "url": "https://pandause.dev/",
+      "domain": "pandause.dev",
+      "title": "Computer-Use SOTA",
+      "description": "When I was building my iOS app I realized that QA agents' testing it was taking 10-20 minutes per cycle. Then …",
+      "category": "agent-framework",
+      "tags": [],
+      "icon": "assets/icons/pandause.dev.png",
+      "score": 57,
+      "weight": 4.204119982655925,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T19:31:25Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
       "id": "github:madelinecameron/constellation",
       "url": "https://github.com/madelinecameron/constellation",
       "domain": "github.com",
@@ -6921,7 +7068,7 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
       "lastSeenAt": "2026-12-06T12:11:53.196Z",
       "status": "online",
@@ -7028,7 +7175,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-03T02:38:44.873Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -7343,7 +7490,28 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T17:47:14Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "github:digbijoylabs/double-charge-bench",
+      "url": "https://github.com/digbijoylabs/double-charge-bench",
+      "domain": "github.com",
+      "title": "Double-Charge Bench – Do AI agents double-wire $25K on 500s?",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "agent-framework",
+      "tags": [],
+      "icon": "assets/icons/github-digbijoylabs-double-charge-bench.jpg",
+      "score": 57,
+      "weight": 3.9542425094393248,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T09:15:59Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -7394,19 +7562,19 @@
       "url": "https://engy.ai/pricing",
       "domain": "engy.ai",
       "title": "engy",
-      "description": "engy 在 models.dev 收录 11 个模型，可通过 API 接入。",
+      "description": "engy 在 models.dev 收录 12 个模型，可通过 API 接入。",
       "category": "llm-provider",
       "tags": [],
       "icon": "assets/icons/engy.ai.svg",
       "score": 57,
-      "weight": 4.15836249209525,
+      "weight": 4.227886704613674,
       "source": [
         "models.dev"
       ],
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-03T02:38:44.873Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -7428,6 +7596,27 @@
       "isNew": false,
       "firstSeenAt": "2026-12-01T19:27:59Z",
       "lastSeenAt": "2026-12-01T21:31:18.569Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:derbaroser-eng.github.io",
+      "url": "https://derbaroser-eng.github.io/art50-marking",
+      "domain": "derbaroser-eng.github.io",
+      "title": "EU AI Act Article 50(2) marking checks, run locally in the browser",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/derbaroser-eng.github.io.svg",
+      "score": 57,
+      "weight": 3.9542425094393248,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T23:28:49Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -7474,6 +7663,27 @@
       "failures": 0
     },
     {
+      "id": "host:uneven.dev",
+      "url": "https://uneven.dev/",
+      "domain": "uneven.dev",
+      "title": "Facing agent obedience issues, I built my own with path-traversal locks",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "agent-framework",
+      "tags": [],
+      "icon": "assets/icons/uneven.dev.png",
+      "score": 57,
+      "weight": 3.9542425094393248,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T20:11:45Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
       "id": "host:ferrow.ai",
       "url": "https://ferrow.ai/",
       "domain": "ferrow.ai",
@@ -7509,9 +7719,30 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T18:02:40Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:useland.space",
+      "url": "https://useland.space/",
+      "domain": "useland.space",
+      "title": "Find ideas worth building with AI",
+      "description": "- AI chat - Design md files - 990+ resources, Scraped everyday - $9 for scale access - MCP coming soon...",
+      "category": "ai-media",
+      "tags": [],
+      "icon": "assets/icons/useland.space.svg",
+      "score": 57,
+      "weight": 3.9542425094393248,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T23:02:48Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -7705,6 +7936,27 @@
       "failures": 0
     },
     {
+      "id": "host:fylo.host",
+      "url": "https://fylo.host/",
+      "domain": "fylo.host",
+      "title": "Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/fylo.host.png",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T07:27:39Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
       "id": "github:satchmakua/gatecheck",
       "url": "https://github.com/satchmakua/gatecheck",
       "domain": "github.com",
@@ -7887,7 +8139,7 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-05T16:05:51Z",
       "lastSeenAt": "2026-12-06T12:11:53.196Z",
       "status": "online",
@@ -7911,6 +8163,27 @@
       "isNew": false,
       "firstSeenAt": "2026-11-27T12:44:11.382Z",
       "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:hackthenews.app",
+      "url": "https://hackthenews.app/",
+      "domain": "hackthenews.app",
+      "title": "HackTheNews.app v3 – News and Research Paper AI summaries, and more",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/hackthenews.app.ico",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T04:11:50Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -7971,9 +8244,9 @@
         "hn"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T02:00:14Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -8016,6 +8289,48 @@
       "isNew": false,
       "firstSeenAt": "2026-12-03T15:37:14Z",
       "lastSeenAt": "2026-12-04T04:32:06.899Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "github:himitsushell/himitsuobfuscator",
+      "url": "https://github.com/HimitsuShell/HimitsuObfuscator",
+      "domain": "github.com",
+      "title": "HimitsuObfuscator – Whitelist LLVM C++ Obfuscator Against AI/Reversers",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/github-himitsushell-himitsuobfuscator.png",
+      "score": 57,
+      "weight": 4.3979400086720375,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T17:13:52Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
+      "id": "host:homm3arena.com",
+      "url": "https://homm3arena.com/report",
+      "domain": "homm3arena.com",
+      "title": "HoMM3 Arena – 10,120 games of coding agents writing Heroes III bots",
+      "description": "Hacker News 社区分享的 AI 项目。",
+      "category": "ai-writing",
+      "tags": [],
+      "icon": "assets/icons/homm3arena.com.png",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T11:43:42Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -8204,7 +8519,7 @@
       "seeded": false,
       "isNew": false,
       "firstSeenAt": "2026-12-04T13:52:12Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
       "status": "online",
       "failures": 0
     },
@@ -8272,6 +8587,27 @@
       "failures": 0
     },
     {
+      "id": "host:coveredyears.com",
+      "url": "https://coveredyears.com/",
+      "domain": "coveredyears.com",
+      "title": "If your income stopped today, how many years would you be covered?",
+      "description": "Hello everyone. I have spent more than 10 years working as an investment manager in funds, in insurance, and a…",
+      "category": "ai-tool",
+      "tags": [],
+      "icon": "assets/icons/coveredyears.com.png",
+      "score": 57,
+      "weight": 3.6020599913279625,
+      "source": [
+        "hn"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-06T16:50:23Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
       "id": "github:jpoimboe/imp",
       "url": "https://github.com/jpoimboe/imp",
       "domain": "github.com",
@@ -8314,6 +8650,27 @@
       "failures": 0
     },
     {
+      "id": "host:infer.flow7.org",
+      "url": "https://infer.flow7.org/opencode",
+      "domain": "infer.flow7.org",
+      "title": "Infer by Flow7",
+      "description": "Infer by Flow7 在 models.dev 收录 10 个模型，可通过 API 接入。",
+      "category": "llm-provider",
+      "tags": [],
+      "icon": "assets/icons/infer.flow7.org.png",
+      "score": 57,
+      "weight": 4.08278537031645,
+      "source": [
+        "models.dev"
+      ],
+      "seeded": false,
+      "isNew": true,
+      "firstSeenAt": "2026-12-07T13:49:08.895Z",
+      "lastSeenAt": "2026-12-07T13:49:08.895Z",
+      "status": "online",
+      "failures": 0
+    },
+    {
       "id": "host:inferenceapis.com",
       "url": "https://inferenceapis.com/models",
       "domain": "inferenceapis.com",
@@ -8328,7 +8685,7 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
       "lastSeenAt": "2026-12-06T12:11:53.196Z",
       "status": "online",
@@ -8475,7 +8832,7 @@
         "models.dev"
       ],
       "seeded": false,
-      "isNew": true,
+      "isNew": false,
       "firstSeenAt": "2026-12-06T12:11:53.196Z",
       "lastSeenAt": "2026-12-06T12:11:53.196Z",
       "status": "online",
@@ -8499,363 +8856,6 @@
       "isNew": false,
       "firstSeenAt": "2026-12-02T14:55:22Z",
       "lastSeenAt": "2026-12-03T02:38:44.873Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:jalapeno-cloud.ai",
-      "url": "https://www.jalapeno-cloud.ai/docs",
-      "domain": "jalapeno-cloud.ai",
-      "title": "Jalapeno Cloud",
-      "description": "Jalapeno Cloud 在 models.dev 收录 17 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/jalapeno-cloud.ai.ico",
-      "score": 57,
-      "weight": 4.510545010206612,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": true,
-      "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:xcarolan/jobhunt",
-      "url": "https://github.com/xcarolan/jobhunt",
-      "domain": "github.com",
-      "title": "Job Hunt",
-      "description": "I'm semi-retired and appalled at the situation with IT jobs (or lack of them on LinkedIn). I threw this togeth…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/github-xcarolan-jobhunt.jpg",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-04T22:59:04Z",
-      "lastSeenAt": "2026-12-05T12:14:17.662Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:jzstoken.com",
-      "url": "https://jzstoken.com/",
-      "domain": "jzstoken.com",
-      "title": "JZSTOKEN",
-      "description": "JZSTOKEN 在 models.dev 收录 22 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/jzstoken.com.svg",
-      "score": 57,
-      "weight": 4.723455672035186,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": true,
-      "firstSeenAt": "2026-12-06T12:11:53.196Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:edwardliuyc/kapelle",
-      "url": "https://github.com/EdwardLiuyc/kapelle",
-      "domain": "github.com",
-      "title": "Kapelle – Terminal chat room for your agents",
-      "description": "Hey HN, I believe many of you feel the same as I did for the last months to 1/2 years. I haven't been this tir…",
-      "category": "coding-agent",
-      "tags": [],
-      "icon": "assets/icons/github-edwardliuyc-kapelle.png",
-      "score": 57,
-      "weight": 4.556302500767288,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": true,
-      "firstSeenAt": "2026-12-05T21:36:27Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:keen.cloud",
-      "url": "https://keen.cloud/",
-      "domain": "keen.cloud",
-      "title": "Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
-      "description": "Hi HN, I'm Miguel. At the start of 2026 I began developing an ISMS/compliance management tool for an ISO27001-…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/keen.cloud.png",
-      "score": 57,
-      "weight": 3.9542425094393248,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-30T05:17:44Z",
-      "lastSeenAt": "2026-11-30T13:58:05.863Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:original-thinking.github.io",
-      "url": "https://original-thinking.github.io/",
-      "domain": "original-thinking.github.io",
-      "title": "Keep the AI polish. Show your human thinking for social media posts",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/original-thinking.github.io.svg",
-      "score": 57,
-      "weight": 4.3979400086720375,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": true,
-      "firstSeenAt": "2026-12-05T19:15:52Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:docs.keln.ai",
-      "url": "https://docs.keln.ai/models-pricing",
-      "domain": "docs.keln.ai",
-      "title": "Keln",
-      "description": "Keln 在 models.dev 收录 13 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/docs.keln.ai.svg",
-      "score": 57,
-      "weight": 4.292256071356476,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-26T12:50:44.271Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:app.trykilter.com",
-      "url": "https://app.trykilter.com/demo/us",
-      "domain": "app.trykilter.com",
-      "title": "Kilter, model what-ifs (IPOs, market crashes, early retirement)",
-      "description": "Kilter lets you model what-ifs in your financial life. What if my company IPOs? What if the market crashes? Wh…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/app.trykilter.com.png",
-      "score": 57,
-      "weight": 3.9542425094393248,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-01T16:02:38Z",
-      "lastSeenAt": "2026-12-01T21:31:18.569Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:docs.kimchi.dev",
-      "url": "https://docs.kimchi.dev/docs/model-apis-pricing",
-      "domain": "docs.kimchi.dev",
-      "title": "Kimchi Inference",
-      "description": "Kimchi Inference 在 models.dev 收录 12 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/docs.kimchi.dev.png",
-      "score": 57,
-      "weight": 4.227886704613674,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-04T04:32:06.899Z",
-      "lastSeenAt": "2026-12-04T04:32:06.899Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:kimi.com",
-      "url": "https://www.kimi.com/code/docs/en/kimi-code/models.html",
-      "domain": "kimi.com",
-      "title": "Kimi For Coding (kimi.ai)",
-      "description": "Kimi For Coding (kimi.ai) 在 models.dev 收录 6 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/kimi.com.ico",
-      "score": 57,
-      "weight": 3.690196080028514,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-03T02:38:44.873Z",
-      "lastSeenAt": "2026-12-04T04:32:06.899Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:santhan-kumar/kllm",
-      "url": "https://github.com/SANTHAN-KUMAR/kllm",
-      "domain": "github.com",
-      "title": "kllm – Free Kaggle GPUs as a local server for Claude Code and opencode",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "coding-agent",
-      "tags": [],
-      "icon": "assets/icons/github-santhan-kumar-kllm.jpg",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-03T15:28:16Z",
-      "lastSeenAt": "2026-12-04T04:32:06.899Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:korouter.ai",
-      "url": "https://korouter.ai/docs",
-      "domain": "korouter.ai",
-      "title": "KoRouter",
-      "description": "KoRouter 在 models.dev 收录 19 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/korouter.ai.png",
-      "score": 57,
-      "weight": 4.6020599913279625,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-11-30T13:58:05.863Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:kunavo.com",
-      "url": "https://kunavo.com/docs/quickstart",
-      "domain": "kunavo.com",
-      "title": "Kunavo",
-      "description": "Kunavo 在 models.dev 收录 19 个模型，可通过 API 接入。",
-      "category": "llm-provider",
-      "tags": [],
-      "icon": "assets/icons/kunavo.com.png",
-      "score": 57,
-      "weight": 4.6020599913279625,
-      "source": [
-        "models.dev"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-01T21:31:18.569Z",
-      "lastSeenAt": "2026-12-01T21:31:18.569Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:usekuriko/kuriko",
-      "url": "https://github.com/UseKuriko/kuriko",
-      "domain": "github.com",
-      "title": "Kuriko – AI-built internal tools in your cloud with SSO, RBAC and RLS",
-      "description": "Hey, I'm Nikhil, currently building from London! I'm building Kuriko after I sold my first startup and thought…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/github-usekuriko-kuriko.png",
-      "score": 57,
-      "weight": 4.690196080028514,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-02T15:11:55Z",
-      "lastSeenAt": "2026-12-03T02:38:44.873Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:playkyper.com",
-      "url": "https://playkyper.com/get",
-      "domain": "playkyper.com",
-      "title": "Kyper – Logic puzzles with proven answers and an AI tutor",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/playkyper.com.png",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-04T18:58:51Z",
-      "lastSeenAt": "2026-12-05T12:14:17.662Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "host:learn-git.jrsjackson26.workers.dev",
-      "url": "https://learn-git.jrsjackson26.workers.dev/",
-      "domain": "learn-git.jrsjackson26.workers.dev",
-      "title": "Learn Git in the Browser",
-      "description": "I feel like AI has enabled a ton of non-coders to start coding, and as a full-time software engineer I've foun…",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/learn-git.jrsjackson26.workers.dev.svg",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-05T00:35:42Z",
-      "lastSeenAt": "2026-12-06T12:11:53.196Z",
-      "status": "online",
-      "failures": 0
-    },
-    {
-      "id": "github:linedesk/linedesk",
-      "url": "https://github.com/linedesk/linedesk",
-      "domain": "github.com",
-      "title": "Linedesk – Open-source AI phone receptionist you can self-host",
-      "description": "Hacker News 社区分享的 AI 项目。",
-      "category": "ai-tool",
-      "tags": [],
-      "icon": "assets/icons/github-linedesk-linedesk.png",
-      "score": 57,
-      "weight": 3.6020599913279625,
-      "source": [
-        "hn"
-      ],
-      "seeded": false,
-      "isNew": false,
-      "firstSeenAt": "2026-12-04T02:29:01Z",
-      "lastSeenAt": "2026-12-04T04:32:06.899Z",
       "status": "online",
       "failures": 0
     }
