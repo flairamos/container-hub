@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2d52"/>
+      <stop offset="1" stop-color="#0d1730"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#plate)" filter="url(#shadow)"/>
+  <g transform="translate(272 272) scale(0.8)">
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M60 150L300 60"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M300 60L540 170"/>
+    <path stroke="#f5f7fb" stroke-opacity="1" stroke-width="20" stroke-linecap="round" d="M60 150L260 310"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M300 60L260 310"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M540 170L260 310"/>
+    <path stroke="#f5f7fb" stroke-opacity="1" stroke-width="20" stroke-linecap="round" d="M540 170L510 430"/>
+    <path stroke="#f5f7fb" stroke-opacity="1" stroke-width="20" stroke-linecap="round" d="M260 310L510 430"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M260 310L90 450"/>
+    <path stroke="#f5f7fb" stroke-opacity="1" stroke-width="20" stroke-linecap="round" d="M60 150L90 450"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M90 450L330 545"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M260 310L330 545"/>
+    <path stroke="#f5f7fb" stroke-opacity="0.5" stroke-width="26" stroke-linecap="round" d="M510 430L330 545"/>
+    <circle cx="60" cy="150" r="44" fill="#f5f7fb"/>
+    <circle cx="300" cy="60" r="44" fill="#f5f7fb"/>
+    <circle cx="540" cy="170" r="44" fill="#f5f7fb"/>
+    <circle cx="260" cy="310" r="44" fill="#f5f7fb"/>
+    <circle cx="510" cy="430" r="44" fill="#f5f7fb"/>
+    <circle cx="90" cy="450" r="44" fill="#f5f7fb"/>
+    <circle cx="330" cy="545" r="44" fill="#f5f7fb"/>
+  </g>
+</svg>
