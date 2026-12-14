@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title desc">
+  <title id="title">Capsule</title>
+  <desc id="desc">Tilted geometric capsule pod with a matte indigo-slate shell and a bright emerald-teal agent core spark.</desc>
+  <style>
+    :root {
+      --cap-shell: #312E81;
+      --cap-rim: #818CF8;
+      --pod-glass: #0F172A;
+      --pod-rim: #2DD4BF;
+      --seam: #E2E8F0;
+      --core: #2DD4BF;
+      --core-ring: #10B981;
+      --glint: #A5B4FC;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --cap-shell: #1E1B4B;
+        --cap-rim: #4338CA;
+        --pod-glass: #ECFDF5;
+        --pod-rim: #0D9488;
+        --seam: #0F172A;
+        --core: #059669;
+        --core-ring: #0D9488;
+        --glint: #6366F1;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="pod-clip">
+      <rect x="7" y="19" width="58" height="34" rx="17"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(-26 36 36)">
+    <g clip-path="url(#pod-clip)">
+      <rect x="7" y="19" width="27" height="34" fill="var(--cap-shell)"/>
+      <rect x="34" y="19" width="31" height="34" fill="var(--pod-glass)"/>
+      <path d="M16 25h13" fill="none" stroke="var(--glint)" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <path d="M34 19.5H24A16.5 16.5 0 0 0 7.5 36 16.5 16.5 0 0 0 24 52.5h10" fill="none" stroke="var(--cap-rim)" stroke-width="3"/>
+    <path d="M34 19.5h14A16.5 16.5 0 0 1 64.5 36 16.5 16.5 0 0 1 48 52.5H34" fill="none" stroke="var(--pod-rim)" stroke-width="3"/>
+    <path d="M34 19v34" fill="none" stroke="var(--seam)" stroke-width="2.8"/>
+    <circle cx="48" cy="36" r="9.5" fill="none" stroke="var(--core-ring)" stroke-width="1.8" stroke-dasharray="3.5 2.5"/>
+    <path d="M48 27.5 51.2 32.8 56.5 36 51.2 39.2 48 44.5 44.8 39.2 39.5 36 44.8 32.8Z" fill="var(--core)"/>
+  </g>
+</svg>

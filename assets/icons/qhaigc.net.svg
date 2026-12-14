@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <circle cx="50" cy="50" r="40" fill="#808080" />
-  <text x="50" y="65" font-family="Times New Roman, serif" font-size="50" fill="white" text-anchor="middle" font-style="italic">f</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Full Sail"><path d="M1 88C27 62 44 37 50 8C68 28 70 64 51 88Q28 86 1 88ZM62 88C76 69 80 49 74 30C91 45 99 65 98 88Q80 86 62 88Z" fill="#101821"/></svg>
