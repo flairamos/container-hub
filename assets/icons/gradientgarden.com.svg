@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 180 1090 860" role="img" aria-label="Gradient Garden">
+  <!-- Gradient Garden's mark: a coaster dip shaded sky blue to yellow to red, with a
+       sprout growing at the bottom. Redrawn as a vector from the owner's artwork so it
+       stays sharp from the 16px tab icon up to merch. Used as the favicon and in .mark. -->
+  <defs>
+    <linearGradient id="gg-dip" x1="110" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3bb4f8"/>
+      <stop offset="0.28" stop-color="#8ec6a0"/>
+      <stop offset="0.46" stop-color="#fcd321"/>
+      <stop offset="0.68" stop-color="#fd9a2e"/>
+      <stop offset="1" stop-color="#ff4b47"/>
+    </linearGradient>
+  </defs>
+  <path d="M175 405 C255 425 305 520 365 660 C430 815 490 930 593 930 C696 930 758 790 828 630 C895 475 950 345 1068 338"
+        fill="none" stroke="url(#gg-dip)" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#52a600">
+    <rect x="563" y="618" width="60" height="240" rx="6"/>
+    <path d="M565 652 C468 646 420 585 418 483 C522 479 590 535 596 628 Z"/>
+    <path d="M596 628 C600 515 676 436 780 433 C781 548 714 622 624 629 Z"/>
+  </g>
+</svg>
