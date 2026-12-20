@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Merlon">
+  <rect width="32" height="32" rx="7" fill="#09090B"/>
+  <path d="M16 5L26 9v7c0 5.9-4.2 9.8-10 10.9C10.2 25.8 6 21.9 6 16V9l10-4z" fill="none" stroke="#FAF8F9" stroke-width="1.8"/>
+  <path d="M11 15.5h10M16 10.5v10" stroke="#FAF8F9" stroke-width="1.8"/>
+</svg>

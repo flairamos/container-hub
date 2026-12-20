@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 207 207">
+  <!-- The AMD arrow, traced from static/image.png (x 609-799). Black on a light
+       browser theme, white on a dark one. -->
+  <style>path{fill:#000}@media (prefers-color-scheme:dark){path{fill:#fff}}</style>
+  <path d="M2 0H191V189L139 137V52H54Z"/>
+  <path d="M53.5 62.5V137.5H128L74.5 191H0V116Z"/>
+</svg>

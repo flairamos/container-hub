@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="MyEnhancer favicon">
+  <defs>
+    <linearGradient id="MyEnhancer-aqua" x1="70" y1="58" x2="442" y2="454" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D7C5"/>
+      <stop offset="1" stop-color="#70E7D8"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="136" fill="url(#MyEnhancer-aqua)"/>
+  <rect x="112" y="112" width="288" height="288" rx="78" fill="none" stroke="#0A0F10" stroke-width="30"/>
+  <path d="M142 350 222 258l58 62 48-50 42 80H142Z" fill="#0A0F10" stroke="#0A0F10" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="334" cy="178" r="34" fill="#FFC58B" stroke="#0A0F10" stroke-width="14"/>
+</svg>
