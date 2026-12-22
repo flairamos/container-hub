@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <g stroke-linejoin="round">
+    <path d="M48 10 L63 48 L48 86 L33 48 Z" fill="#dc9a74" stroke="#dc9a74" stroke-width="9"/>
+    <path d="M48 10 L63 48 L48 86 L33 48 Z" fill="#a8461a" stroke="#a8461a" stroke-width="9" clip-path="url(#t)"/>
+    <clipPath id="t"><rect x="0" y="0" width="96" height="48"/></clipPath>
+    <circle cx="48" cy="48" r="6.5" fill="#f6f3ed"/>
+  </g>
+</svg>
