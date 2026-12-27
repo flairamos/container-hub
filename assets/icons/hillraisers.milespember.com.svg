@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="192" height="192">
+ <title>Hill Raisers SF dirt bike</title>
+ <rect width="96" height="96" rx="20" fill="#dafe2e"/>
+ <g stroke="#0a1825" stroke-linejoin="round">
+  <g fill="none" stroke-width="8">
+   <circle cx="22" cy="68" r="15"/>
+   <circle cx="75" cy="60" r="15"/>
+  </g>
+  <path d="m22 68 25-9-14-19m42 20L57 20H46" fill="none" stroke-width="6" stroke-linecap="round"/>
+  <path fill="#0a1825" stroke-width="3" d="m5 29 24 4 11 5 13-11 7 15-9 19-12 2-11-19-15-4z"/>
+  <path fill="#ff692e" stroke-width="3" d="m22 38 17 2 16-12 6 12-20 10-8-6z"/>
+  <path fill="#fff" stroke-width="4" d="m56 27 11-4 2 8 15-2-18 10-5-1z"/>
+  <path fill="#dafe2e" stroke="none" d="m39 52 9-2-2 7-6 1z"/>
+ </g>
+</svg>

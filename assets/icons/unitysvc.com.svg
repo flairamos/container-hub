@@ -1,0 +1,13 @@
+<svg width="32" height="32" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="unitysvc">
+  <title>unitysvc favicon</title>
+  <!-- Flat fill + slightly fatter slots so the socket survives at 16px. -->
+  <defs>
+    <mask id="usvcFav">
+      <rect x="0" y="0" width="100" height="100" rx="22" fill="#fff"/>
+      <rect x="30" y="25" width="10" height="30" rx="5" fill="#000"/>
+      <rect x="60" y="25" width="10" height="30" rx="5" fill="#000"/>
+      <rect x="41" y="63" width="18" height="10" rx="5" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="100" height="100" rx="22" fill="#F4A22E" mask="url(#usvcFav)"/>
+</svg>
