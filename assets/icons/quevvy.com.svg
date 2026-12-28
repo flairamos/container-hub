@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+  <style>
+    g { fill: #111111; }
+    @media (prefers-color-scheme: dark) {
+      g { fill: #FFFFFF; }
+    }
+  </style>
+  <g transform="translate(0 3)">
+    <path d="M40 30 C40 18 49 10 61 10 H75 C90 10 101 22 101 37 V65 Q101 69 97 69 H82 Q78 69 78 65 V39 Q78 30 69 30 Z"/>
+    <path d="M107 39 C120 39 130 49 130 62 V71 C130 86 118 97 103 97 H76 Q72 97 72 93 V80 Q72 76 76 76 H99 Q107 76 107 68 Z"/>
+    <path d="M102 104 C102 117 92 125 79 125 H68 C53 125 42 113 42 98 V70 Q42 66 46 66 H60 Q64 66 64 70 V96 Q64 104 72 104 Z"/>
+    <path d="M35 97 C22 97 12 87 12 74 V64 C12 49 24 37 39 37 H68 Q72 37 72 41 V55 Q72 59 68 59 H43 Q35 59 35 67 Z"/>
+  </g>
+</svg>
