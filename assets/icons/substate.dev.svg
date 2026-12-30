@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" color="#eeeeee">
+  <!-- An aircraft and its wake, on a tile. The tab icon can't read style.css, so its two colours
+       copy the paper and ink there. Headers draw #mark alone, in the colour of their text.
+       The stroke takes the points off. -->
+  <rect width="64" height="64" rx="14" fill="#151515"/>
+  <g id="mark" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="1">
+    <path d="M32 10.07 47.88 39.96 32 32.95 16.12 39.96Z"/>
+    <path d="M32 42.46 49.72 50.8 47.38 55.78 32 48.54 16.62 55.78 14.28 50.8Z"/>
+  </g>
+</svg>
