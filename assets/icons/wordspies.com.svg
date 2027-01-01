@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#0f1115"/>
+  <rect x="7" y="7" width="15" height="15" rx="3" fill="#e5484d"/>
+  <path d="M10.5 10.5h8a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-5l-2.5 2.2v-2.2h-.5a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z" fill="#e8dcc0"/>
+  <rect x="26" y="7" width="15" height="15" rx="3" fill="#3e63dd"/>
+  <rect x="27.5" y="12" width="12" height="5" rx="2.5" fill="#0f1115"/>
+  <circle cx="30.8" cy="14.5" r="1.4" fill="#e8dcc0"/>
+  <circle cx="36.2" cy="14.5" r="1.4" fill="#e8dcc0"/>
+  <rect x="7" y="26" width="15" height="15" rx="3" fill="#7c9cff"/>
+  <path d="M14.5 28C15.1 32 15.6 32.9 19.5 33.5C15.6 34.1 15.1 35 14.5 39C13.9 35 13.4 34.1 9.5 33.5C13.4 32.9 13.9 32 14.5 28z" fill="#e8dcc0"/>
+  <rect x="26" y="26" width="15" height="15" rx="3" fill="#e8dcc0"/>
+  <circle cx="32.9" cy="37.1" r="1.95" fill="#e5484d" stroke="#fff" stroke-width=".75"/>
+  <circle cx="37.7" cy="37.1" r="1.95" fill="#3e63dd" stroke="#fff" stroke-width=".75"/>
+</svg>
