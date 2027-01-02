@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="全球 AI 日报">
+  <rect width="64" height="64" rx="16" fill="#07080c"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#1dd6ff" stroke-width="1.5"/>
+  <circle cx="46" cy="18" r="3.5" fill="#47f5f8"/>
+  <path d="M16 44h32" stroke="#0075ff" stroke-width="1.5"/>
+  <text x="32" y="40" fill="#f4f7fb" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="20" font-weight="700" text-anchor="middle">AI</text>
+</svg>
